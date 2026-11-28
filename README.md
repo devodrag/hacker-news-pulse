@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev)**
-  `▲ 363 pts` &nbsp;·&nbsp; [💬 90 comments](https://news.ycombinator.com/item?id=50674218) &nbsp;·&nbsp; <sub>by nreece</sub>
+- **[Moratorium](https://cs.stanford.edu/~knuth/moratorium.html)**
+  `▲ 433 pts` &nbsp;·&nbsp; [💬 110 comments](https://news.ycombinator.com/item?id=50680168) &nbsp;·&nbsp; <sub>by floitsch</sub>
 
-- **[Loom seamlessly combines weaving, knitting and braiding](https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding)**
-  `▲ 139 pts` &nbsp;·&nbsp; [💬 15 comments](https://news.ycombinator.com/item?id=50632052) &nbsp;·&nbsp; <sub>by PaulHoule</sub>
+- **[Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)**
+  `▲ 866 pts` &nbsp;·&nbsp; [💬 366 comments](https://news.ycombinator.com/item?id=50676723) &nbsp;·&nbsp; <sub>by DeepLogin</sub>
 
-- **[Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/)**
-  `▲ 433 pts` &nbsp;·&nbsp; [💬 161 comments](https://news.ycombinator.com/item?id=50672565) &nbsp;·&nbsp; <sub>by ComputedCamp995</sub>
+- **[Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)**
+  `▲ 80 pts` &nbsp;·&nbsp; [💬 31 comments](https://news.ycombinator.com/item?id=50681616) &nbsp;·&nbsp; <sub>by eiiot</sub>
 
-- **[Knuth: Moratorium on Error Reports](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html)**
-  `▲ 134 pts` &nbsp;·&nbsp; [💬 62 comments](https://news.ycombinator.com/item?id=50674452) &nbsp;·&nbsp; <sub>by ultraficial</sub>
+- **[Computer Disease (2020)](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)**
+  `▲ 156 pts` &nbsp;·&nbsp; [💬 56 comments](https://news.ycombinator.com/item?id=50679708) &nbsp;·&nbsp; <sub>by jvanderbot</sub>
 
-- **[The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh)**
-  `▲ 394 pts` &nbsp;·&nbsp; [💬 100 comments](https://news.ycombinator.com/item?id=50657346) &nbsp;·&nbsp; <sub>by sheepscreek</sub>
+- **[Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)**
+  `▲ 142 pts` &nbsp;·&nbsp; [💬 98 comments](https://news.ycombinator.com/item?id=50681509) &nbsp;·&nbsp; <sub>by tombakerbuilds</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: bouncemarket – a live prediction market game for a bouncing ball](https://bouncemarket.minhanhday.com/)**
-  `▲ 381 pts` &nbsp;·&nbsp; [💬 128 comments](https://news.ycombinator.com/item?id=50667726) &nbsp;·&nbsp; <sub>by mday404</sub>
+- **[Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)**
+  `▲ 80 pts` &nbsp;·&nbsp; [💬 31 comments](https://news.ycombinator.com/item?id=50681616) &nbsp;·&nbsp; <sub>by eiiot</sub>
 
-- **[Show HN: Fleetlayer – Framework for running many AI agents on multiple machines](https://fleetlayer.ai/)**
-  `▲ 7 pts` &nbsp;·&nbsp; [💬 2 comments](https://news.ycombinator.com/item?id=50675831) &nbsp;·&nbsp; <sub>by nathan_f77</sub>
+- **[Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)**
+  `▲ 6 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50682432) &nbsp;·&nbsp; <sub>by matthewtoast</sub>
 
-- **[Show HN: Analysis of Hacker News predictions since 2008](https://hnpredictions.com/)**
-  `▲ 98 pts` &nbsp;·&nbsp; [💬 77 comments](https://news.ycombinator.com/item?id=50633531) &nbsp;·&nbsp; <sub>by mv4</sub>
+- **[Show HN: Luciole Mono – terminal font designed for legibility](https://scriptor-pro.github.io/luciole-mono/)**
+  `▲ 138 pts` &nbsp;·&nbsp; [💬 50 comments](https://news.ycombinator.com/item?id=50677091) &nbsp;·&nbsp; <sub>by BaudouinVH</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
-- **[The Riemann Hypothesis proof written out as readable papers](https://news.ycombinator.com/item?id=50674717)**
-  `▲ 12 pts` &nbsp;·&nbsp; [💬 1 comments](https://news.ycombinator.com/item?id=50674717) &nbsp;·&nbsp; <sub>by dtrejopizzo</sub>
-
-- **[Tell HN: Happy Thanksgiving](https://news.ycombinator.com/item?id=50655664)**
-  `▲ 720 pts` &nbsp;·&nbsp; [💬 157 comments](https://news.ycombinator.com/item?id=50655664) &nbsp;·&nbsp; <sub>by ericmay</sub>
-
 - **[Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?](https://news.ycombinator.com/item?id=50630809)**
   `▲ 477 pts` &nbsp;·&nbsp; [💬 362 comments](https://news.ycombinator.com/item?id=50630809) &nbsp;·&nbsp; <sub>by weli</sub>
+
+- **[Tell HN: Happy Thanksgiving](https://news.ycombinator.com/item?id=50655664)**
+  `▲ 722 pts` &nbsp;·&nbsp; [💬 157 comments](https://news.ycombinator.com/item?id=50655664) &nbsp;·&nbsp; <sub>by ericmay</sub>
+
+- **[Tell HN: Lots of Ask HNs again](https://news.ycombinator.com/item?id=50649864)**
+  `▲ 411 pts` &nbsp;·&nbsp; [💬 155 comments](https://news.ycombinator.com/item?id=50649864) &nbsp;·&nbsp; <sub>by dang</sub>
 
 ---
 
