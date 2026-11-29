@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)**
-  `▲ 101 pts` &nbsp;·&nbsp; [💬 29 comments](https://news.ycombinator.com/item?id=50685643) &nbsp;·&nbsp; <sub>by peter_d_sherman</sub>
+- **[Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)**
+  `▲ 486 pts` &nbsp;·&nbsp; [💬 236 comments](https://news.ycombinator.com/item?id=50690685) &nbsp;·&nbsp; <sub>by amaccuish</sub>
 
-- **[Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)**
-  `▲ 322 pts` &nbsp;·&nbsp; [💬 84 comments](https://news.ycombinator.com/item?id=50684400) &nbsp;·&nbsp; <sub>by ChrisArchitect</sub>
+- **[I Fucking Hate Snaps](https://ifuckinghatesnaps.com/)**
+  `▲ 65 pts` &nbsp;·&nbsp; [💬 39 comments](https://news.ycombinator.com/item?id=50691994) &nbsp;·&nbsp; <sub>by kennydale</sub>
 
-- **['Enormous fear': Scientist shares arrest by ICE despite pristine paper trail](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail)**
-  `▲ 112 pts` &nbsp;·&nbsp; [💬 64 comments](https://news.ycombinator.com/item?id=50686093) &nbsp;·&nbsp; <sub>by Alien1Being</sub>
+- **[If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)**
+  `▲ 207 pts` &nbsp;·&nbsp; [💬 51 comments](https://news.ycombinator.com/item?id=50689816) &nbsp;·&nbsp; <sub>by madflojo</sub>
 
-- **[Get a Cable Modem Go to Jail (1999)](http://telecom.csail.mit.edu/judy-sammel.html)**
-  `▲ 26 pts` &nbsp;·&nbsp; [💬 4 comments](https://news.ycombinator.com/item?id=50686078) &nbsp;·&nbsp; <sub>by romania1</sub>
+- **[How the US Economy Works – an interactive map](https://economy.fogpier.com/)**
+  `▲ 56 pts` &nbsp;·&nbsp; [💬 24 comments](https://news.ycombinator.com/item?id=50691676) &nbsp;·&nbsp; <sub>by Indian_in_US</sub>
 
-- **[The M-Vave FM-1 FM Synthesizer and the Success of Open Source](https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source)**
-  `▲ 62 pts` &nbsp;·&nbsp; [💬 42 comments](https://news.ycombinator.com/item?id=50629853) &nbsp;·&nbsp; <sub>by speckx</sub>
+- **[TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)**
+  `▲ 166 pts` &nbsp;·&nbsp; [💬 63 comments](https://news.ycombinator.com/item?id=50689903) &nbsp;·&nbsp; <sub>by hvp1621</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
+- **[Show HN: Flat fee inference limited by speed, not tokens](https://wideband.dev/app?promo=HACKERNEWS)**
+  `▲ 22 pts` &nbsp;·&nbsp; [💬 21 comments](https://news.ycombinator.com/item?id=50690687) &nbsp;·&nbsp; <sub>by valliveeti</sub>
+
 - **[Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)**
-  `▲ 482 pts` &nbsp;·&nbsp; [💬 143 comments](https://news.ycombinator.com/item?id=50681616) &nbsp;·&nbsp; <sub>by eiiot</sub>
+  `▲ 575 pts` &nbsp;·&nbsp; [💬 174 comments](https://news.ycombinator.com/item?id=50681616) &nbsp;·&nbsp; <sub>by eiiot</sub>
 
 - **[Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)**
-  `▲ 37 pts` &nbsp;·&nbsp; [💬 12 comments](https://news.ycombinator.com/item?id=50685105) &nbsp;·&nbsp; <sub>by petabyt</sub>
-
-- **[Show HN: Archive95, an independent archive of the early web](https://archive95.net/)**
-  `▲ 121 pts` &nbsp;·&nbsp; [💬 15 comments](https://news.ycombinator.com/item?id=50682132) &nbsp;·&nbsp; <sub>by WumboSpasm</sub>
+  `▲ 53 pts` &nbsp;·&nbsp; [💬 32 comments](https://news.ycombinator.com/item?id=50685105) &nbsp;·&nbsp; <sub>by petabyt</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
-- **[GTA 6 is a tech demo and a playable ad for GTA 6 Online. Change my mind](https://news.ycombinator.com/item?id=50686116)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 6 comments](https://news.ycombinator.com/item?id=50686116) &nbsp;·&nbsp; <sub>by DmitryO</sub>
+- **[Ask HN: Android takes 14GB on my phone. Why does it not include a manual?](https://news.ycombinator.com/item?id=50690208)**
+  `▲ 7 pts` &nbsp;·&nbsp; [💬 4 comments](https://news.ycombinator.com/item?id=50690208) &nbsp;·&nbsp; <sub>by RetroTechie</sub>
 
-- **[Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?](https://news.ycombinator.com/item?id=50630809)**
-  `▲ 478 pts` &nbsp;·&nbsp; [💬 363 comments](https://news.ycombinator.com/item?id=50630809) &nbsp;·&nbsp; <sub>by weli</sub>
+- **[Why does Claude have a 4 hour limit?](https://news.ycombinator.com/item?id=50687151)**
+  `▲ 5 pts` &nbsp;·&nbsp; [💬 3 comments](https://news.ycombinator.com/item?id=50687151) &nbsp;·&nbsp; <sub>by tombakerbuilds</sub>
 
-- **[Tell HN: Happy Thanksgiving](https://news.ycombinator.com/item?id=50655664)**
-  `▲ 723 pts` &nbsp;·&nbsp; [💬 158 comments](https://news.ycombinator.com/item?id=50655664) &nbsp;·&nbsp; <sub>by ericmay</sub>
+- **[Tell HN: Don't use AI to write your comments or they'll get automatically killed](https://news.ycombinator.com/item?id=50685061)**
+  `▲ 38 pts` &nbsp;·&nbsp; [💬 51 comments](https://news.ycombinator.com/item?id=50685061) &nbsp;·&nbsp; <sub>by nathan_f77</sub>
 
 ---
 
