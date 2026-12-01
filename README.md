@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) HACKER NEWS PULSE &nbsp;|&nbsp; AUTOMATED DAILY DIGEST</b></code></p>
-  <h1><b>HN PULSE // 2026-11-30</b></h1>
+  <h1><b>HN PULSE // 2026-12-01</b></h1>
   <p>Curated developer intelligence, trending engineering debates, and community showcases.</p>
 </div>
 
@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Ask HN: Apple suspended my dev account 69 days ago and no human will respond](https://news.ycombinator.com/item?id=50697631)**
-  `▲ 388 pts` &nbsp;·&nbsp; [💬 138 comments](https://news.ycombinator.com/item?id=50697631) &nbsp;·&nbsp; <sub>by spichakovda</sub>
+- **[Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/)**
+  `▲ 447 pts` &nbsp;·&nbsp; [💬 267 comments](https://news.ycombinator.com/item?id=50707834) &nbsp;·&nbsp; <sub>by nwcs</sub>
 
-- **[People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/)**
-  `▲ 100 pts` &nbsp;·&nbsp; [💬 34 comments](https://news.ycombinator.com/item?id=50698797) &nbsp;·&nbsp; <sub>by nvmdbljstm</sub>
+- **[Best Buy will officially sell physical media in stores again](https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/)**
+  `▲ 312 pts` &nbsp;·&nbsp; [💬 197 comments](https://news.ycombinator.com/item?id=50707866) &nbsp;·&nbsp; <sub>by kartik147</sub>
 
-- **[Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)**
-  `▲ 10 pts` &nbsp;·&nbsp; [💬 1 comments](https://news.ycombinator.com/item?id=50698903) &nbsp;·&nbsp; <sub>by rreyes1979</sub>
+- **[Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)**
+  `▲ 217 pts` &nbsp;·&nbsp; [💬 104 comments](https://news.ycombinator.com/item?id=50707904) &nbsp;·&nbsp; <sub>by Skrillor</sub>
 
-- **[Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0)**
-  `▲ 14 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50698834) &nbsp;·&nbsp; <sub>by DrDeadCrash</sub>
+- **[Cloudflare Clairic System One Extraction Models Are Now Open-Weight](https://blog.cloudflare.com/open-clairic/)**
+  `▲ 43 pts` &nbsp;·&nbsp; [💬 11 comments](https://news.ycombinator.com/item?id=50710269) &nbsp;·&nbsp; <sub>by reddmachine</sub>
 
-- **[Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)**
-  `▲ 321 pts` &nbsp;·&nbsp; [💬 147 comments](https://news.ycombinator.com/item?id=50695539) &nbsp;·&nbsp; <sub>by multifasciatus</sub>
+- **[Red heads are linked to a mutation that makes them resistant to anesthesia (2024)](https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia)**
+  `▲ 86 pts` &nbsp;·&nbsp; [💬 55 comments](https://news.ycombinator.com/item?id=50709211) &nbsp;·&nbsp; <sub>by illidan1000</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)**
-  `▲ 604 pts` &nbsp;·&nbsp; [💬 181 comments](https://news.ycombinator.com/item?id=50681616) &nbsp;·&nbsp; <sub>by eiiot</sub>
+- **[Show HN: Understanding FAT16 – an interactive filesystem explainer](https://fat16.asciitweezers.com/)**
+  `▲ 51 pts` &nbsp;·&nbsp; [💬 3 comments](https://news.ycombinator.com/item?id=50678938) &nbsp;·&nbsp; <sub>by giant_fern</sub>
 
-- **[Show HN: Ventium: A Verilog Pentium Implementation That Runs Win95 and Quake](https://github.com/AL-255/ventium)**
-  `▲ 4 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50697116) &nbsp;·&nbsp; <sub>by al255</sub>
+- **[Show HN: Device, a free open-source DAW for Mac, Windows and Linux](https://devicedaw.github.io/)**
+  `▲ 124 pts` &nbsp;·&nbsp; [💬 56 comments](https://news.ycombinator.com/item?id=50704595) &nbsp;·&nbsp; <sub>by devicedaw</sub>
 
-- **[Show HN: LazygitGo – A native Git GUI powered by Lazygit (pure Go)](https://github.com/FleetingEcho/lazygitGo)**
-  `▲ 4 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50696981) &nbsp;·&nbsp; <sub>by FleetingSound</sub>
+- **[Show HN: Web app to practice piano from a MIDI file](https://piano.alexitc.com)**
+  `▲ 41 pts` &nbsp;·&nbsp; [💬 15 comments](https://news.ycombinator.com/item?id=50699112) &nbsp;·&nbsp; <sub>by AlexITC</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
+- **[Advice buying local AI machine](https://news.ycombinator.com/item?id=50708743)**
+  `▲ 5 pts` &nbsp;·&nbsp; [💬 8 comments](https://news.ycombinator.com/item?id=50708743) &nbsp;·&nbsp; <sub>by jay_kyburz</sub>
+
 - **[Ask HN: What software and hardware are you sing for self hosted LLM rigs?](https://news.ycombinator.com/item?id=50695664)**
-  `▲ 29 pts` &nbsp;·&nbsp; [💬 10 comments](https://news.ycombinator.com/item?id=50695664) &nbsp;·&nbsp; <sub>by NegativeLatency</sub>
+  `▲ 35 pts` &nbsp;·&nbsp; [💬 14 comments](https://news.ycombinator.com/item?id=50695664) &nbsp;·&nbsp; <sub>by NegativeLatency</sub>
 
-- **[Ask HN: Android takes 14GB on my phone. Why does it not include a manual?](https://news.ycombinator.com/item?id=50690208)**
-  `▲ 15 pts` &nbsp;·&nbsp; [💬 4 comments](https://news.ycombinator.com/item?id=50690208) &nbsp;·&nbsp; <sub>by RetroTechie</sub>
-
-- **[Ask HN: Founders who shut down a company, what did you do with the code?](https://news.ycombinator.com/item?id=50695351)**
-  `▲ 6 pts` &nbsp;·&nbsp; [💬 4 comments](https://news.ycombinator.com/item?id=50695351) &nbsp;·&nbsp; <sub>by sethross</sub>
+- **[Ask HN: When do you find it sane to delegate to AI?](https://news.ycombinator.com/item?id=50704008)**
+  `▲ 5 pts` &nbsp;·&nbsp; [💬 9 comments](https://news.ycombinator.com/item?id=50704008) &nbsp;·&nbsp; <sub>by couleur</sub>
 
 ---
 
