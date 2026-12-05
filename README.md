@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) HACKER NEWS PULSE &nbsp;|&nbsp; AUTOMATED DAILY DIGEST</b></code></p>
-  <h1><b>HN PULSE // 2026-12-04</b></h1>
+  <h1><b>HN PULSE // 2026-12-05</b></h1>
   <p>Curated developer intelligence, trending engineering debates, and community showcases.</p>
 </div>
 
@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)**
-  `▲ 635 pts` &nbsp;·&nbsp; [💬 449 comments](https://news.ycombinator.com/item?id=50762585) &nbsp;·&nbsp; <sub>by cbeuw</sub>
+- **[Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/)**
+  `▲ 57 pts` &nbsp;·&nbsp; [💬 10 comments](https://news.ycombinator.com/item?id=50772169) &nbsp;·&nbsp; <sub>by tornikeo</sub>
 
-- **[Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security)**
-  `▲ 219 pts` &nbsp;·&nbsp; [💬 110 comments](https://news.ycombinator.com/item?id=50764475) &nbsp;·&nbsp; <sub>by speckx</sub>
+- **[Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)**
+  `▲ 281 pts` &nbsp;·&nbsp; [💬 93 comments](https://news.ycombinator.com/item?id=50770970) &nbsp;·&nbsp; <sub>by DeepLogin</sub>
 
-- **[Rare books destroyed in truck crash, upending Oakland man's future](https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/)**
-  `▲ 159 pts` &nbsp;·&nbsp; [💬 46 comments](https://news.ycombinator.com/item?id=50764364) &nbsp;·&nbsp; <sub>by gnabgib</sub>
+- **[My second-hand 5G router came with a Tailscale backdoor named after me](https://blog.euhe.eu/posts/second-hand-router-backdoor/)**
+  `▲ 31 pts` &nbsp;·&nbsp; [💬 10 comments](https://news.ycombinator.com/item?id=50772179) &nbsp;·&nbsp; <sub>by siguiriya</sub>
 
-- **[Into which trinitarian heresy hath ye fallen?](https://blesswrong.com)**
-  `▲ 244 pts` &nbsp;·&nbsp; [💬 161 comments](https://news.ycombinator.com/item?id=50764235) &nbsp;·&nbsp; <sub>by rachelshu</sub>
+- **[California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278)**
+  `▲ 69 pts` &nbsp;·&nbsp; [💬 20 comments](https://news.ycombinator.com/item?id=50771319) &nbsp;·&nbsp; <sub>by DeepLogin</sub>
 
-- **[CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv)**
-  `▲ 298 pts` &nbsp;·&nbsp; [💬 123 comments](https://news.ycombinator.com/item?id=50762368) &nbsp;·&nbsp; <sub>by kls0e</sub>
+- **[My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/)**
+  `▲ 636 pts` &nbsp;·&nbsp; [💬 305 comments](https://news.ycombinator.com/item?id=50768834) &nbsp;·&nbsp; <sub>by maplet</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
 - **[Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX](https://github.com/weavon/weavon)**
-  `▲ 181 pts` &nbsp;·&nbsp; [💬 92 comments](https://news.ycombinator.com/item?id=50762625) &nbsp;·&nbsp; <sub>by deyvium</sub>
+  `▲ 312 pts` &nbsp;·&nbsp; [💬 137 comments](https://news.ycombinator.com/item?id=50762625) &nbsp;·&nbsp; <sub>by deyvium</sub>
 
-- **[Show HN: AI tools that run in browser via WebGPU with no uploads](https://offlaneai.com/)**
-  `▲ 11 pts` &nbsp;·&nbsp; [💬 2 comments](https://news.ycombinator.com/item?id=50766754) &nbsp;·&nbsp; <sub>by MykhailoSailor</sub>
+- **[Show HN: SealBook – run a whole investigation from raw files to signed findings](https://sealbook.org/)**
+  `▲ 4 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50771578) &nbsp;·&nbsp; <sub>by level09</sub>
 
-- **[Show HN: Plastic disk force chain simulator](https://forcechains.jkool.dev/)**
-  `▲ 14 pts` &nbsp;·&nbsp; [💬 7 comments](https://news.ycombinator.com/item?id=50765469) &nbsp;·&nbsp; <sub>by qtk8</sub>
+- **[Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements](https://gitvolt.com/)**
+  `▲ 3 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50771404) &nbsp;·&nbsp; <sub>by francislavoie</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
+- **[Ask HN: Who wants to be hired? (December 2026)](https://news.ycombinator.com/item?id=50716605)**
+  `▲ 116 pts` &nbsp;·&nbsp; [💬 632 comments](https://news.ycombinator.com/item?id=50716605) &nbsp;·&nbsp; <sub>by whoishiring</sub>
+
 - **[Ask HN: What non-AI products are you working on?](https://news.ycombinator.com/item?id=50760079)**
-  `▲ 62 pts` &nbsp;·&nbsp; [💬 87 comments](https://news.ycombinator.com/item?id=50760079) &nbsp;·&nbsp; <sub>by simonkk</sub>
+  `▲ 77 pts` &nbsp;·&nbsp; [💬 98 comments](https://news.ycombinator.com/item?id=50760079) &nbsp;·&nbsp; <sub>by simonkk</sub>
 
-- **[You may want to rewatch Terminator (1984)](https://news.ycombinator.com/item?id=50766559)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50766559) &nbsp;·&nbsp; <sub>by claude-ai</sub>
-
-- **[Ask HN: Is building a SaaS business still worth it?](https://news.ycombinator.com/item?id=50765512)**
-  `▲ 5 pts` &nbsp;·&nbsp; [💬 5 comments](https://news.ycombinator.com/item?id=50765512) &nbsp;·&nbsp; <sub>by speedylight</sub>
+- **[Ask HN: Who is hiring? (December 2026)](https://news.ycombinator.com/item?id=50716606)**
+  `▲ 233 pts` &nbsp;·&nbsp; [💬 274 comments](https://news.ycombinator.com/item?id=50716606) &nbsp;·&nbsp; <sub>by whoishiring</sub>
 
 ---
 
