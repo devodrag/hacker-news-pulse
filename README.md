@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/)**
-  `▲ 57 pts` &nbsp;·&nbsp; [💬 10 comments](https://news.ycombinator.com/item?id=50772169) &nbsp;·&nbsp; <sub>by tornikeo</sub>
+- **[Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)**
+  `▲ 671 pts` &nbsp;·&nbsp; [💬 534 comments](https://news.ycombinator.com/item?id=50775641) &nbsp;·&nbsp; <sub>by aghuang</sub>
 
-- **[Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)**
-  `▲ 281 pts` &nbsp;·&nbsp; [💬 93 comments](https://news.ycombinator.com/item?id=50770970) &nbsp;·&nbsp; <sub>by DeepLogin</sub>
+- **[RSS Still Works](https://toolbox.rss.here.now/)**
+  `▲ 53 pts` &nbsp;·&nbsp; [💬 18 comments](https://news.ycombinator.com/item?id=50778105) &nbsp;·&nbsp; <sub>by DeepLogin</sub>
 
-- **[My second-hand 5G router came with a Tailscale backdoor named after me](https://blog.euhe.eu/posts/second-hand-router-backdoor/)**
-  `▲ 31 pts` &nbsp;·&nbsp; [💬 10 comments](https://news.ycombinator.com/item?id=50772179) &nbsp;·&nbsp; <sub>by siguiriya</sub>
+- **[Brazil Sends Google the Bill for YouTube's Fake AI Doctors](https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/)**
+  `▲ 30 pts` &nbsp;·&nbsp; [💬 5 comments](https://news.ycombinator.com/item?id=50777949) &nbsp;·&nbsp; <sub>by gnabgib</sub>
 
-- **[California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278)**
-  `▲ 69 pts` &nbsp;·&nbsp; [💬 20 comments](https://news.ycombinator.com/item?id=50771319) &nbsp;·&nbsp; <sub>by DeepLogin</sub>
+- **[DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html)**
+  `▲ 116 pts` &nbsp;·&nbsp; [💬 21 comments](https://news.ycombinator.com/item?id=50776787) &nbsp;·&nbsp; <sub>by robinpie</sub>
 
-- **[My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/)**
-  `▲ 636 pts` &nbsp;·&nbsp; [💬 305 comments](https://news.ycombinator.com/item?id=50768834) &nbsp;·&nbsp; <sub>by maplet</sub>
+- **[Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)**
+  `▲ 254 pts` &nbsp;·&nbsp; [💬 95 comments](https://news.ycombinator.com/item?id=50774578) &nbsp;·&nbsp; <sub>by doener</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX](https://github.com/weavon/weavon)**
-  `▲ 312 pts` &nbsp;·&nbsp; [💬 137 comments](https://news.ycombinator.com/item?id=50762625) &nbsp;·&nbsp; <sub>by deyvium</sub>
+- **[Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters](https://d20bench.com)**
+  `▲ 4 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50778122) &nbsp;·&nbsp; <sub>by johnpolacek</sub>
 
-- **[Show HN: SealBook – run a whole investigation from raw files to signed findings](https://sealbook.org/)**
-  `▲ 4 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50771578) &nbsp;·&nbsp; <sub>by level09</sub>
+- **[Show HN: Post-quantum secure boot for the ESP32 and Pico 2](https://github.com/microtun/microtun-boot)**
+  `▲ 76 pts` &nbsp;·&nbsp; [💬 25 comments](https://news.ycombinator.com/item?id=50772972) &nbsp;·&nbsp; <sub>by dpeckett</sub>
 
-- **[Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements](https://gitvolt.com/)**
-  `▲ 3 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50771404) &nbsp;·&nbsp; <sub>by francislavoie</sub>
+- **[Show HN: Scene.p10node – A handbook of camera angles, shots and film technique](https://scene.p10node.org/en)**
+  `▲ 129 pts` &nbsp;·&nbsp; [💬 11 comments](https://news.ycombinator.com/item?id=50734761) &nbsp;·&nbsp; <sub>by pierreneter</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
-- **[Ask HN: Who wants to be hired? (December 2026)](https://news.ycombinator.com/item?id=50716605)**
-  `▲ 116 pts` &nbsp;·&nbsp; [💬 632 comments](https://news.ycombinator.com/item?id=50716605) &nbsp;·&nbsp; <sub>by whoishiring</sub>
+- **[Ask HN: Buy a physical security key now, or wait for post-quantum versions?](https://news.ycombinator.com/item?id=50778033)**
+  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50778033) &nbsp;·&nbsp; <sub>by zernoshka</sub>
 
-- **[Ask HN: What non-AI products are you working on?](https://news.ycombinator.com/item?id=50760079)**
-  `▲ 77 pts` &nbsp;·&nbsp; [💬 98 comments](https://news.ycombinator.com/item?id=50760079) &nbsp;·&nbsp; <sub>by simonkk</sub>
+- **[Ask HN: How do I reach a human being at Microsoft to fix a problem?](https://news.ycombinator.com/item?id=50773852)**
+  `▲ 44 pts` &nbsp;·&nbsp; [💬 30 comments](https://news.ycombinator.com/item?id=50773852) &nbsp;·&nbsp; <sub>by helaoban</sub>
 
-- **[Ask HN: Who is hiring? (December 2026)](https://news.ycombinator.com/item?id=50716606)**
-  `▲ 233 pts` &nbsp;·&nbsp; [💬 274 comments](https://news.ycombinator.com/item?id=50716606) &nbsp;·&nbsp; <sub>by whoishiring</sub>
+- **[Browser After Arc](https://news.ycombinator.com/item?id=50777453)**
+  `▲ 3 pts` &nbsp;·&nbsp; [💬 1 comments](https://news.ycombinator.com/item?id=50777453) &nbsp;·&nbsp; <sub>by josephlion</sub>
 
 ---
 
