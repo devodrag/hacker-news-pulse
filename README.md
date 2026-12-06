@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)**
-  `▲ 202 pts` &nbsp;·&nbsp; [💬 38 comments](https://news.ycombinator.com/item?id=50781297) &nbsp;·&nbsp; <sub>by weeha</sub>
+- **[Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)**
+  `▲ 670 pts` &nbsp;·&nbsp; [💬 260 comments](https://news.ycombinator.com/item?id=50784883) &nbsp;·&nbsp; <sub>by iamjs</sub>
 
-- **[Intel confirms Hyper-Threading flaw in several CPUs](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m)**
-  `▲ 98 pts` &nbsp;·&nbsp; [💬 45 comments](https://news.ycombinator.com/item?id=50781892) &nbsp;·&nbsp; <sub>by lucamark</sub>
+- **[Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)**
+  `▲ 343 pts` &nbsp;·&nbsp; [💬 58 comments](https://news.ycombinator.com/item?id=50785014) &nbsp;·&nbsp; <sub>by thetrustworthy</sub>
 
-- **[MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/)**
-  `▲ 252 pts` &nbsp;·&nbsp; [💬 72 comments](https://news.ycombinator.com/item?id=50780836) &nbsp;·&nbsp; <sub>by gmays</sub>
+- **[How fast can you break an elliptic curve?](https://ecdlp.live/)**
+  `▲ 176 pts` &nbsp;·&nbsp; [💬 52 comments](https://news.ycombinator.com/item?id=50785772) &nbsp;·&nbsp; <sub>by grittygrease</sub>
 
-- **[Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens](https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens)**
-  `▲ 41 pts` &nbsp;·&nbsp; [💬 1 comments](https://news.ycombinator.com/item?id=50728683) &nbsp;·&nbsp; <sub>by tsaki</sub>
+- **[Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi)**
+  `▲ 200 pts` &nbsp;·&nbsp; [💬 100 comments](https://news.ycombinator.com/item?id=50787332) &nbsp;·&nbsp; <sub>by cdrnsf</sub>
 
-- **[Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)**
-  `▲ 1121 pts` &nbsp;·&nbsp; [💬 749 comments](https://news.ycombinator.com/item?id=50775641) &nbsp;·&nbsp; <sub>by aghuang</sub>
+- **[I randomly started caring about coconut water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html)**
+  `▲ 217 pts` &nbsp;·&nbsp; [💬 137 comments](https://news.ycombinator.com/item?id=50716851) &nbsp;·&nbsp; <sub>by mcbobgorge</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: Garmin POV Runner](https://github.com/Lallassu/garmin-runner)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50782797) &nbsp;·&nbsp; <sub>by nergal</sub>
+- **[Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/)**
+  `▲ 11 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50788058) &nbsp;·&nbsp; <sub>by stingrae</sub>
 
-- **[Show HN: Picture as a QR Code – Visual QR Code Generator (Image Fills the Code)](https://pictureqrcode.com/)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50782768) &nbsp;·&nbsp; <sub>by laurin42</sub>
+- **[Show HN: Plays – a video player for macOS and Linux that gets HDR right](https://github.com/velocityzen/Plays)**
+  `▲ 3 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50788153) &nbsp;·&nbsp; <sub>by velocityzen</sub>
 
-- **[Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)](https://github.com/csa7mdm/a2a-gateway)**
-  `▲ 10 pts` &nbsp;·&nbsp; [💬 1 comments](https://news.ycombinator.com/item?id=50781207) &nbsp;·&nbsp; <sub>by csa7mdm</sub>
+- **[Show HN: Project Tabs for JetBrains IDEs on Windows and Linux](https://github.com/seunggabi/jetbrains-window-tabs)**
+  `▲ 2 pts` &nbsp;·&nbsp; [💬 1 comments](https://news.ycombinator.com/item?id=50787919) &nbsp;·&nbsp; <sub>by seunggabi</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
-- **[Ask HN: Are PRs still the right way to review AI written code?](https://news.ycombinator.com/item?id=50780860)**
-  `▲ 17 pts` &nbsp;·&nbsp; [💬 14 comments](https://news.ycombinator.com/item?id=50780860) &nbsp;·&nbsp; <sub>by davidest</sub>
+- **[Ask HN: Any Prompt Injection?](https://news.ycombinator.com/item?id=50787779)**
+  `▲ 3 pts` &nbsp;·&nbsp; [💬 1 comments](https://news.ycombinator.com/item?id=50787779) &nbsp;·&nbsp; <sub>by NeOchenHorosho</sub>
 
-- **[Ask HN: How do I reach a human being at Microsoft to fix a problem?](https://news.ycombinator.com/item?id=50773852)**
-  `▲ 57 pts` &nbsp;·&nbsp; [💬 33 comments](https://news.ycombinator.com/item?id=50773852) &nbsp;·&nbsp; <sub>by helaoban</sub>
+- **[Were Nov outages insider companies updating cryptography?](https://news.ycombinator.com/item?id=50782906)**
+  `▲ 11 pts` &nbsp;·&nbsp; [💬 3 comments](https://news.ycombinator.com/item?id=50782906) &nbsp;·&nbsp; <sub>by chaseadam17</sub>
 
-- **[Ask HN: Where can I run a Racket program that generates 1T random characters?](https://news.ycombinator.com/item?id=50781582)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 4 comments](https://news.ycombinator.com/item?id=50781582) &nbsp;·&nbsp; <sub>by nyc111</sub>
+- **[Ask HN: Worth switching back from Cursor to Antigravity](https://news.ycombinator.com/item?id=50784899)**
+  `▲ 4 pts` &nbsp;·&nbsp; [💬 4 comments](https://news.ycombinator.com/item?id=50784899) &nbsp;·&nbsp; <sub>by lecodexai</sub>
 
 ---
 
