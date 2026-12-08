@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) HACKER NEWS PULSE &nbsp;|&nbsp; AUTOMATED DAILY DIGEST</b></code></p>
-  <h1><b>HN PULSE // 2026-12-07</b></h1>
+  <h1><b>HN PULSE // 2026-12-08</b></h1>
   <p>Curated developer intelligence, trending engineering debates, and community showcases.</p>
 </div>
 
@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[RCE Exploit in TeamViewer](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)**
-  `▲ 114 pts` &nbsp;·&nbsp; [💬 24 comments](https://news.ycombinator.com/item?id=50793983) &nbsp;·&nbsp; <sub>by gaybees</sub>
+- **[Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)**
+  `▲ 453 pts` &nbsp;·&nbsp; [💬 102 comments](https://news.ycombinator.com/item?id=50800677) &nbsp;·&nbsp; <sub>by acossta</sub>
 
-- **[No Internet, No Problem: LoRa for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/)**
-  `▲ 92 pts` &nbsp;·&nbsp; [💬 21 comments](https://news.ycombinator.com/item?id=50793627) &nbsp;·&nbsp; <sub>by quintussss</sub>
+- **[Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)**
+  `▲ 745 pts` &nbsp;·&nbsp; [💬 85 comments](https://news.ycombinator.com/item?id=50798828) &nbsp;·&nbsp; <sub>by susam</sub>
 
-- **[The smooth 4D Poincaré conjecture is apparently false](https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/)**
-  `▲ 26 pts` &nbsp;·&nbsp; [💬 8 comments](https://news.ycombinator.com/item?id=50794140) &nbsp;·&nbsp; <sub>by goatley</sub>
+- **[Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)**
+  `▲ 80 pts` &nbsp;·&nbsp; [💬 36 comments](https://news.ycombinator.com/item?id=50803268) &nbsp;·&nbsp; <sub>by wglb</sub>
 
-- **[Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/)**
-  `▲ 351 pts` &nbsp;·&nbsp; [💬 103 comments](https://news.ycombinator.com/item?id=50753954) &nbsp;·&nbsp; <sub>by teleforce</sub>
+- **[Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/)**
+  `▲ 40 pts` &nbsp;·&nbsp; [💬 2 comments](https://news.ycombinator.com/item?id=50803387) &nbsp;·&nbsp; <sub>by lnyan</sub>
 
-- **[So all software is free as in money now?](https://matduggan.com/so-all-software-is-free-as-in-money-now/)**
-  `▲ 55 pts` &nbsp;·&nbsp; [💬 31 comments](https://news.ycombinator.com/item?id=50792816) &nbsp;·&nbsp; <sub>by self</sub>
+- **[21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)**
+  `▲ 191 pts` &nbsp;·&nbsp; [💬 53 comments](https://news.ycombinator.com/item?id=50800830) &nbsp;·&nbsp; <sub>by talboren</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/)**
-  `▲ 149 pts` &nbsp;·&nbsp; [💬 13 comments](https://news.ycombinator.com/item?id=50788058) &nbsp;·&nbsp; <sub>by stingrae</sub>
+- **[Show HN: I found a dead Microsoft URL on a $3 shirt and registered it](https://defyallchallenges.com/)**
+  `▲ 195 pts` &nbsp;·&nbsp; [💬 47 comments](https://news.ycombinator.com/item?id=50799160) &nbsp;·&nbsp; <sub>by blnkhz</sub>
 
-- **[Show HN: Low-Poly Version of Helsinki](https://helsinki.catjam.fi/)**
-  `▲ 7 pts` &nbsp;·&nbsp; [💬 8 comments](https://news.ycombinator.com/item?id=50792969) &nbsp;·&nbsp; <sub>by wyozi</sub>
+- **[Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows](https://postbirdapp.com/)**
+  `▲ 19 pts` &nbsp;·&nbsp; [💬 3 comments](https://news.ycombinator.com/item?id=50803342) &nbsp;·&nbsp; <sub>by pavelevst</sub>
 
-- **[Show HN: Nakedeye a 1.9 MB browser for AI agents that only reads what u can see](https://github.com/ixchio/nakedeye)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50793347) &nbsp;·&nbsp; <sub>by ixchio</sub>
+- **[Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)](https://github.com/gfire-sigs/gvx)**
+  `▲ 63 pts` &nbsp;·&nbsp; [💬 15 comments](https://news.ycombinator.com/item?id=50774390) &nbsp;·&nbsp; <sub>by lemonmint</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
-- **[Tell HN: Codex is classifying even out of memory bughunts as cybersecurity](https://news.ycombinator.com/item?id=50794492)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50794492) &nbsp;·&nbsp; <sub>by vintagedave</sub>
+- **[Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)**
+  `▲ 745 pts` &nbsp;·&nbsp; [💬 85 comments](https://news.ycombinator.com/item?id=50798828) &nbsp;·&nbsp; <sub>by susam</sub>
 
-- **[Rewrite Neovim in Rust with new APIs to build plugins easily, worth it?](https://news.ycombinator.com/item?id=50791796)**
-  `▲ 5 pts` &nbsp;·&nbsp; [💬 14 comments](https://news.ycombinator.com/item?id=50791796) &nbsp;·&nbsp; <sub>by deepakcoder</sub>
+- **[Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973)**
+  `▲ 423 pts` &nbsp;·&nbsp; [💬 398 comments](https://news.ycombinator.com/item?id=50797973) &nbsp;·&nbsp; <sub>by dylanhouli</sub>
 
-- **[Ask HN: Can we add NOAGENTIC/NOVIBE flag to job postings?](https://news.ycombinator.com/item?id=50793390)**
-  `▲ 5 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50793390) &nbsp;·&nbsp; <sub>by zerr</sub>
+- **[Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504)**
+  `▲ 221 pts` &nbsp;·&nbsp; [💬 213 comments](https://news.ycombinator.com/item?id=50796504) &nbsp;·&nbsp; <sub>by nonethewiser</sub>
 
 ---
 
