@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) HACKER NEWS PULSE &nbsp;|&nbsp; AUTOMATED DAILY DIGEST</b></code></p>
-  <h1><b>HN PULSE // 2026-12-11</b></h1>
+  <h1><b>HN PULSE // 2026-12-12</b></h1>
   <p>Curated developer intelligence, trending engineering debates, and community showcases.</p>
 </div>
 
@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Revealed: UK Police Are Using Phone-Extraction Technology Against Activists](https://zeteo.uk/p/revealed-how-uk-police-use-phone)**
-  `▲ 192 pts` &nbsp;·&nbsp; [💬 111 comments](https://news.ycombinator.com/item?id=50856029) &nbsp;·&nbsp; <sub>by latein</sub>
+- **[Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)**
+  `▲ 355 pts` &nbsp;·&nbsp; [💬 172 comments](https://news.ycombinator.com/item?id=50864336) &nbsp;·&nbsp; <sub>by DeepLogin</sub>
 
-- **[GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)**
-  `▲ 40 pts` &nbsp;·&nbsp; [💬 1 comments](https://news.ycombinator.com/item?id=50857431) &nbsp;·&nbsp; <sub>by sfkgtbor</sub>
+- **[A critical Home Assistant bug](https://lwn.net/Articles/1113166/)**
+  `▲ 21 pts` &nbsp;·&nbsp; [💬 18 comments](https://news.ycombinator.com/item?id=50867211) &nbsp;·&nbsp; <sub>by coryalthoff</sub>
 
-- **[OpenFace – A permanent archive for open-source AI models](https://openface.co/)**
-  `▲ 661 pts` &nbsp;·&nbsp; [💬 135 comments](https://news.ycombinator.com/item?id=50850418) &nbsp;·&nbsp; <sub>by RachelF</sub>
+- **[Southern Ocean nears ominous shell-dissolving threshold](https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold)**
+  `▲ 40 pts` &nbsp;·&nbsp; [💬 17 comments](https://news.ycombinator.com/item?id=50866496) &nbsp;·&nbsp; <sub>by pseudolus</sub>
 
-- **[Crush v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)**
-  `▲ 34 pts` &nbsp;·&nbsp; [💬 21 comments](https://news.ycombinator.com/item?id=50856699) &nbsp;·&nbsp; <sub>by andreynering</sub>
+- **[Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)**
+  `▲ 533 pts` &nbsp;·&nbsp; [💬 149 comments](https://news.ycombinator.com/item?id=50863065) &nbsp;·&nbsp; <sub>by LatentFox</sub>
 
-- **[Secret Squares: Why Do Quadratic Forms Rule Physics?](https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/)**
-  `▲ 29 pts` &nbsp;·&nbsp; [💬 23 comments](https://news.ycombinator.com/item?id=50856305) &nbsp;·&nbsp; <sub>by ibobev</sub>
+- **[TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)**
+  `▲ 9 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50867196) &nbsp;·&nbsp; <sub>by coconutrandom</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login](https://github-unwrapped.netlify.app)**
-  `▲ 29 pts` &nbsp;·&nbsp; [💬 10 comments](https://news.ycombinator.com/item?id=50854266) &nbsp;·&nbsp; <sub>by nikhils4</sub>
+- **[Show HN: Building a Peer to Peer "Internet"](https://github.com/plainprince/pwb)**
+  `▲ 129 pts` &nbsp;·&nbsp; [💬 83 comments](https://news.ycombinator.com/item?id=50864434) &nbsp;·&nbsp; <sub>by plainprince</sub>
 
-- **[Show HN: Danish public transport isochrones computed in the browser](https://www.isochrone.dk/)**
-  `▲ 40 pts` &nbsp;·&nbsp; [💬 6 comments](https://news.ycombinator.com/item?id=50839235) &nbsp;·&nbsp; <sub>by aubryio</sub>
+- **[Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)**
+  `▲ 37 pts` &nbsp;·&nbsp; [💬 16 comments](https://news.ycombinator.com/item?id=50865651) &nbsp;·&nbsp; <sub>by azzurriii</sub>
 
-- **[Show HN: I scored 12k stays near national parks for dark skies and quiet](https://unplugstays.com/)**
-  `▲ 9 pts` &nbsp;·&nbsp; [💬 2 comments](https://news.ycombinator.com/item?id=50853546) &nbsp;·&nbsp; <sub>by dubovetzky</sub>
+- **[Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)**
+  `▲ 356 pts` &nbsp;·&nbsp; [💬 93 comments](https://news.ycombinator.com/item?id=50838363) &nbsp;·&nbsp; <sub>by simedw</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
-- **[Dark Mode for HN (Request)](https://news.ycombinator.com/item?id=50856923)**
-  `▲ 64 pts` &nbsp;·&nbsp; [💬 33 comments](https://news.ycombinator.com/item?id=50856923) &nbsp;·&nbsp; <sub>by jeomon</sub>
+- **[Ask HN: Technical books for learning AI?](https://news.ycombinator.com/item?id=50854831)**
+  `▲ 310 pts` &nbsp;·&nbsp; [💬 129 comments](https://news.ycombinator.com/item?id=50854831) &nbsp;·&nbsp; <sub>by Hack3r1729</sub>
 
-- **[Ask HN: Technical Books for Learning AI?](https://news.ycombinator.com/item?id=50854831)**
-  `▲ 56 pts` &nbsp;·&nbsp; [💬 63 comments](https://news.ycombinator.com/item?id=50854831) &nbsp;·&nbsp; <sub>by Hack3r1729</sub>
+- **[What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)**
+  `▲ 58 pts` &nbsp;·&nbsp; [💬 79 comments](https://news.ycombinator.com/item?id=50865757) &nbsp;·&nbsp; <sub>by Rocka24</sub>
 
-- **[Ask HN: Parents of HN, how do you guide your kids into digital life?](https://news.ycombinator.com/item?id=50852567)**
-  `▲ 6 pts` &nbsp;·&nbsp; [💬 10 comments](https://news.ycombinator.com/item?id=50852567) &nbsp;·&nbsp; <sub>by yoaviram</sub>
+- **[Ask HN: Can I have your IP address please?](https://news.ycombinator.com/item?id=50866431)**
+  `▲ 7 pts` &nbsp;·&nbsp; [💬 13 comments](https://news.ycombinator.com/item?id=50866431) &nbsp;·&nbsp; <sub>by goodthink</sub>
 
 ---
 
