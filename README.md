@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) HACKER NEWS PULSE &nbsp;|&nbsp; AUTOMATED DAILY DIGEST</b></code></p>
-  <h1><b>HN PULSE // 2026-12-12</b></h1>
+  <h1><b>HN PULSE // 2026-12-13</b></h1>
   <p>Curated developer intelligence, trending engineering debates, and community showcases.</p>
 </div>
 
@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)**
-  `▲ 355 pts` &nbsp;·&nbsp; [💬 172 comments](https://news.ycombinator.com/item?id=50864336) &nbsp;·&nbsp; <sub>by DeepLogin</sub>
+- **[Apple's password reset is offline with error 503](https://iforgot.apple.com/)**
+  `▲ 203 pts` &nbsp;·&nbsp; [💬 99 comments](https://news.ycombinator.com/item?id=50875702) &nbsp;·&nbsp; <sub>by sandebert</sub>
 
-- **[A critical Home Assistant bug](https://lwn.net/Articles/1113166/)**
-  `▲ 21 pts` &nbsp;·&nbsp; [💬 18 comments](https://news.ycombinator.com/item?id=50867211) &nbsp;·&nbsp; <sub>by coryalthoff</sub>
+- **[I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/)**
+  `▲ 117 pts` &nbsp;·&nbsp; [💬 57 comments](https://news.ycombinator.com/item?id=50876644) &nbsp;·&nbsp; <sub>by kotrys_bartas</sub>
 
-- **[Southern Ocean nears ominous shell-dissolving threshold](https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold)**
-  `▲ 40 pts` &nbsp;·&nbsp; [💬 17 comments](https://news.ycombinator.com/item?id=50866496) &nbsp;·&nbsp; <sub>by pseudolus</sub>
+- **[First Steps on a New Server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)**
+  `▲ 147 pts` &nbsp;·&nbsp; [💬 81 comments](https://news.ycombinator.com/item?id=50876802) &nbsp;·&nbsp; <sub>by dalvrosa</sub>
 
-- **[Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)**
-  `▲ 533 pts` &nbsp;·&nbsp; [💬 149 comments](https://news.ycombinator.com/item?id=50863065) &nbsp;·&nbsp; <sub>by LatentFox</sub>
+- **[Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)**
+  `▲ 124 pts` &nbsp;·&nbsp; [💬 56 comments](https://news.ycombinator.com/item?id=50875205) &nbsp;·&nbsp; <sub>by giuliomagnifico</sub>
 
-- **[TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)**
-  `▲ 9 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50867196) &nbsp;·&nbsp; <sub>by coconutrandom</sub>
+- **[Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)**
+  `▲ 416 pts` &nbsp;·&nbsp; [💬 818 comments](https://news.ycombinator.com/item?id=50872798) &nbsp;·&nbsp; <sub>by joddystreet</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: Building a Peer to Peer "Internet"](https://github.com/plainprince/pwb)**
-  `▲ 129 pts` &nbsp;·&nbsp; [💬 83 comments](https://news.ycombinator.com/item?id=50864434) &nbsp;·&nbsp; <sub>by plainprince</sub>
+- **[Show HN: A mashup between array-oriented lang and Korean Hangul](https://garo-lang.interjectedfuture.com/)**
+  `▲ 54 pts` &nbsp;·&nbsp; [💬 15 comments](https://news.ycombinator.com/item?id=50809004) &nbsp;·&nbsp; <sub>by iamwil</sub>
 
-- **[Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)**
-  `▲ 37 pts` &nbsp;·&nbsp; [💬 16 comments](https://news.ycombinator.com/item?id=50865651) &nbsp;·&nbsp; <sub>by azzurriii</sub>
+- **[Show HN: Rex-gnome – unofficial GNOME client for Rex terminal multiplexer](https://grikomsn.github.io/rex-gnome/)**
+  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50877708) &nbsp;·&nbsp; <sub>by griko</sub>
 
-- **[Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)**
-  `▲ 356 pts` &nbsp;·&nbsp; [💬 93 comments](https://news.ycombinator.com/item?id=50838363) &nbsp;·&nbsp; <sub>by simedw</sub>
+- **[Show HN: An app and website that tell you what sports game to watch and why](https://www.thelineup.is/tonight)**
+  `▲ 3 pts` &nbsp;·&nbsp; [💬 3 comments](https://news.ycombinator.com/item?id=50877474) &nbsp;·&nbsp; <sub>by vtanna</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
-- **[Ask HN: Technical books for learning AI?](https://news.ycombinator.com/item?id=50854831)**
-  `▲ 310 pts` &nbsp;·&nbsp; [💬 129 comments](https://news.ycombinator.com/item?id=50854831) &nbsp;·&nbsp; <sub>by Hack3r1729</sub>
+- **[Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)**
+  `▲ 416 pts` &nbsp;·&nbsp; [💬 818 comments](https://news.ycombinator.com/item?id=50872798) &nbsp;·&nbsp; <sub>by joddystreet</sub>
 
-- **[What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)**
-  `▲ 58 pts` &nbsp;·&nbsp; [💬 79 comments](https://news.ycombinator.com/item?id=50865757) &nbsp;·&nbsp; <sub>by Rocka24</sub>
+- **[Has anyone written a complex software system with Claude?](https://news.ycombinator.com/item?id=50876719)**
+  `▲ 22 pts` &nbsp;·&nbsp; [💬 35 comments](https://news.ycombinator.com/item?id=50876719) &nbsp;·&nbsp; <sub>by code-delta-app</sub>
 
-- **[Ask HN: Can I have your IP address please?](https://news.ycombinator.com/item?id=50866431)**
-  `▲ 7 pts` &nbsp;·&nbsp; [💬 13 comments](https://news.ycombinator.com/item?id=50866431) &nbsp;·&nbsp; <sub>by goodthink</sub>
+- **[Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)**
+  `▲ 440 pts` &nbsp;·&nbsp; [💬 489 comments](https://news.ycombinator.com/item?id=50865757) &nbsp;·&nbsp; <sub>by Rocka24</sub>
 
 ---
 
