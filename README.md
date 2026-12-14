@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) HACKER NEWS PULSE &nbsp;|&nbsp; AUTOMATED DAILY DIGEST</b></code></p>
-  <h1><b>HN PULSE // 2026-12-13</b></h1>
+  <h1><b>HN PULSE // 2026-12-14</b></h1>
   <p>Curated developer intelligence, trending engineering debates, and community showcases.</p>
 </div>
 
@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Apple's password reset is offline with error 503](https://iforgot.apple.com/)**
-  `▲ 203 pts` &nbsp;·&nbsp; [💬 99 comments](https://news.ycombinator.com/item?id=50875702) &nbsp;·&nbsp; <sub>by sandebert</sub>
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)**
+  `▲ 1359 pts` &nbsp;·&nbsp; [💬 616 comments](https://news.ycombinator.com/item?id=50889013) &nbsp;·&nbsp; <sub>by dares2573</sub>
 
-- **[I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/)**
-  `▲ 117 pts` &nbsp;·&nbsp; [💬 57 comments](https://news.ycombinator.com/item?id=50876644) &nbsp;·&nbsp; <sub>by kotrys_bartas</sub>
+- **[US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/)**
+  `▲ 70 pts` &nbsp;·&nbsp; [💬 5 comments](https://news.ycombinator.com/item?id=50893491) &nbsp;·&nbsp; <sub>by bhrlady</sub>
 
-- **[First Steps on a New Server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)**
-  `▲ 147 pts` &nbsp;·&nbsp; [💬 81 comments](https://news.ycombinator.com/item?id=50876802) &nbsp;·&nbsp; <sub>by dalvrosa</sub>
+- **[Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14)**
+  `▲ 174 pts` &nbsp;·&nbsp; [💬 71 comments](https://news.ycombinator.com/item?id=50891222) &nbsp;·&nbsp; <sub>by rmedaer</sub>
 
-- **[Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)**
-  `▲ 124 pts` &nbsp;·&nbsp; [💬 56 comments](https://news.ycombinator.com/item?id=50875205) &nbsp;·&nbsp; <sub>by giuliomagnifico</sub>
+- **[Gemini Agent](https://gemini.google/overview/agent/)**
+  `▲ 49 pts` &nbsp;·&nbsp; [💬 32 comments](https://news.ycombinator.com/item?id=50893169) &nbsp;·&nbsp; <sub>by asdfologist</sub>
 
-- **[Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)**
-  `▲ 416 pts` &nbsp;·&nbsp; [💬 818 comments](https://news.ycombinator.com/item?id=50872798) &nbsp;·&nbsp; <sub>by joddystreet</sub>
+- **[HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)**
+  `▲ 356 pts` &nbsp;·&nbsp; [💬 207 comments](https://news.ycombinator.com/item?id=50889233) &nbsp;·&nbsp; <sub>by Atreiden</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: A mashup between array-oriented lang and Korean Hangul](https://garo-lang.interjectedfuture.com/)**
-  `▲ 54 pts` &nbsp;·&nbsp; [💬 15 comments](https://news.ycombinator.com/item?id=50809004) &nbsp;·&nbsp; <sub>by iamwil</sub>
+- **[Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)**
+  `▲ 39 pts` &nbsp;·&nbsp; [💬 4 comments](https://news.ycombinator.com/item?id=50893397) &nbsp;·&nbsp; <sub>by james_impliu</sub>
 
-- **[Show HN: Rex-gnome – unofficial GNOME client for Rex terminal multiplexer](https://grikomsn.github.io/rex-gnome/)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50877708) &nbsp;·&nbsp; <sub>by griko</sub>
+- **[Show HN: Pomar – Small, fast compiling, system programming language](https://bbodi.github.io/pomarlang/)**
+  `▲ 24 pts` &nbsp;·&nbsp; [💬 42 comments](https://news.ycombinator.com/item?id=50891170) &nbsp;·&nbsp; <sub>by bbodi</sub>
 
-- **[Show HN: An app and website that tell you what sports game to watch and why](https://www.thelineup.is/tonight)**
-  `▲ 3 pts` &nbsp;·&nbsp; [💬 3 comments](https://news.ycombinator.com/item?id=50877474) &nbsp;·&nbsp; <sub>by vtanna</sub>
+- **[Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg](https://github.com/gnawbit/tabretake)**
+  `▲ 27 pts` &nbsp;·&nbsp; [💬 1 comments](https://news.ycombinator.com/item?id=50890206) &nbsp;·&nbsp; <sub>by gnawbit</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
-- **[Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)**
-  `▲ 416 pts` &nbsp;·&nbsp; [💬 818 comments](https://news.ycombinator.com/item?id=50872798) &nbsp;·&nbsp; <sub>by joddystreet</sub>
+- **[Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)**
+  `▲ 351 pts` &nbsp;·&nbsp; [💬 412 comments](https://news.ycombinator.com/item?id=50890747) &nbsp;·&nbsp; <sub>by JacquesLRB</sub>
 
-- **[Has anyone written a complex software system with Claude?](https://news.ycombinator.com/item?id=50876719)**
-  `▲ 22 pts` &nbsp;·&nbsp; [💬 35 comments](https://news.ycombinator.com/item?id=50876719) &nbsp;·&nbsp; <sub>by code-delta-app</sub>
+- **[Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426)**
+  `▲ 362 pts` &nbsp;·&nbsp; [💬 1196 comments](https://news.ycombinator.com/item?id=50880426) &nbsp;·&nbsp; <sub>by david927</sub>
 
-- **[Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)**
-  `▲ 440 pts` &nbsp;·&nbsp; [💬 489 comments](https://news.ycombinator.com/item?id=50865757) &nbsp;·&nbsp; <sub>by Rocka24</sub>
+- **[Ask HN: Best podcasts of 2026?](https://news.ycombinator.com/item?id=50876124)**
+  `▲ 449 pts` &nbsp;·&nbsp; [💬 491 comments](https://news.ycombinator.com/item?id=50876124) &nbsp;·&nbsp; <sub>by adriancooney</sub>
 
 ---
 
