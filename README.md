@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)**
-  `▲ 436 pts` &nbsp;·&nbsp; [💬 234 comments](https://news.ycombinator.com/item?id=50917761) &nbsp;·&nbsp; <sub>by mbekhit</sub>
+- **[The end of Anna's Archive](https://annas-archive.gl/)**
+  `▲ 1657 pts` &nbsp;·&nbsp; [💬 371 comments](https://news.ycombinator.com/item?id=50924202) &nbsp;·&nbsp; <sub>by jarboot</sub>
 
-- **[Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)**
-  `▲ 192 pts` &nbsp;·&nbsp; [💬 34 comments](https://news.ycombinator.com/item?id=50917360) &nbsp;·&nbsp; <sub>by Ericuka</sub>
+- **[Own Your Phone Initiative](https://www.ownyourphone.org/)**
+  `▲ 363 pts` &nbsp;·&nbsp; [💬 114 comments](https://news.ycombinator.com/item?id=50925154) &nbsp;·&nbsp; <sub>by todsacerdoti</sub>
 
-- **[Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)**
-  `▲ 815 pts` &nbsp;·&nbsp; [💬 238 comments](https://news.ycombinator.com/item?id=50912948) &nbsp;·&nbsp; <sub>by zdw</sub>
+- **[Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)**
+  `▲ 149 pts` &nbsp;·&nbsp; [💬 55 comments](https://news.ycombinator.com/item?id=50925298) &nbsp;·&nbsp; <sub>by acossta</sub>
 
-- **[Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)**
-  `▲ 2324 pts` &nbsp;·&nbsp; [💬 1163 comments](https://news.ycombinator.com/item?id=50906571) &nbsp;·&nbsp; <sub>by edent</sub>
+- **[Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)**
+  `▲ 216 pts` &nbsp;·&nbsp; [💬 65 comments](https://news.ycombinator.com/item?id=50924548) &nbsp;·&nbsp; <sub>by MrFinch</sub>
 
-- **[Ubiquiti Introduces UniFi Remote and Hardware KVM](https://blog.ui.com/article/introducing-unifi-remote)**
-  `▲ 40 pts` &nbsp;·&nbsp; [💬 20 comments](https://news.ycombinator.com/item?id=50918356) &nbsp;·&nbsp; <sub>by reimertz</sub>
+- **[Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/)**
+  `▲ 174 pts` &nbsp;·&nbsp; [💬 51 comments](https://news.ycombinator.com/item?id=50923985) &nbsp;·&nbsp; <sub>by wondersky</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
+- **[Show HN: A relief map you can pour water on](https://tactile.earth/cloudburst/)**
+  `▲ 51 pts` &nbsp;·&nbsp; [💬 11 comments](https://news.ycombinator.com/item?id=50924255) &nbsp;·&nbsp; <sub>by andyszy</sub>
+
+- **[Show HN: WinGlide – Automate Windows apps without hijacking your mouse](https://github.com/Lkkisme/winglide)**
+  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50927060) &nbsp;·&nbsp; <sub>by lkk751126</sub>
+
 - **[Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound](https://sparkyniner.github.io/undertone/)**
-  `▲ 90 pts` &nbsp;·&nbsp; [💬 16 comments](https://news.ycombinator.com/item?id=50914988) &nbsp;·&nbsp; <sub>by 1sairajbalaji</sub>
-
-- **[Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server](https://github.com/yazinsai/localgpt)**
-  `▲ 28 pts` &nbsp;·&nbsp; [💬 10 comments](https://news.ycombinator.com/item?id=50914919) &nbsp;·&nbsp; <sub>by yazinsai</sub>
-
-- **[Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886)**
-  `▲ 125 pts` &nbsp;·&nbsp; [💬 58 comments](https://news.ycombinator.com/item?id=50905886) &nbsp;·&nbsp; <sub>by windsor</sub>
+  `▲ 119 pts` &nbsp;·&nbsp; [💬 28 comments](https://news.ycombinator.com/item?id=50914988) &nbsp;·&nbsp; <sub>by 1sairajbalaji</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
 - **[Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326)**
-  `▲ 380 pts` &nbsp;·&nbsp; [💬 302 comments](https://news.ycombinator.com/item?id=50908326) &nbsp;·&nbsp; <sub>by ex-aws-dude</sub>
+  `▲ 410 pts` &nbsp;·&nbsp; [💬 334 comments](https://news.ycombinator.com/item?id=50908326) &nbsp;·&nbsp; <sub>by ex-aws-dude</sub>
 
-- **[Ask HN: Is the mood tense?](https://news.ycombinator.com/item?id=50914832)**
-  `▲ 68 pts` &nbsp;·&nbsp; [💬 60 comments](https://news.ycombinator.com/item?id=50914832) &nbsp;·&nbsp; <sub>by asdfsa32</sub>
+- **[Canadian Bill C-22 (Lawful Access Act): Is Tailscale at Risk?](https://news.ycombinator.com/item?id=50926740)**
+  `▲ 4 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50926740) &nbsp;·&nbsp; <sub>by scblzn</sub>
 
-- **[Ask HN: Is Hacker News getting slower?](https://news.ycombinator.com/item?id=50910683)**
-  `▲ 273 pts` &nbsp;·&nbsp; [💬 136 comments](https://news.ycombinator.com/item?id=50910683) &nbsp;·&nbsp; <sub>by ijidak</sub>
+- **[Ask HN: Why is there such glee for AI subsuming humanity?](https://news.ycombinator.com/item?id=50922488)**
+  `▲ 129 pts` &nbsp;·&nbsp; [💬 193 comments](https://news.ycombinator.com/item?id=50922488) &nbsp;·&nbsp; <sub>by bubblegumcrisis</sub>
 
 ---
 
