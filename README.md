@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)**
-  `▲ 1478 pts` &nbsp;·&nbsp; [💬 579 comments](https://news.ycombinator.com/item?id=50927980) &nbsp;·&nbsp; <sub>by slopinthebag</sub>
+- **[Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)**
+  `▲ 192 pts` &nbsp;·&nbsp; [💬 118 comments](https://news.ycombinator.com/item?id=50940325) &nbsp;·&nbsp; <sub>by terramex</sub>
 
-- **[The end of Anna's Archive](https://annas-archive.gl/)**
-  `▲ 3126 pts` &nbsp;·&nbsp; [💬 746 comments](https://news.ycombinator.com/item?id=50924202) &nbsp;·&nbsp; <sub>by jarboot</sub>
+- **[Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)**
+  `▲ 890 pts` &nbsp;·&nbsp; [💬 241 comments](https://news.ycombinator.com/item?id=50936183) &nbsp;·&nbsp; <sub>by laurex</sub>
 
-- **[Our buildings have grown uglier](https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture)**
-  `▲ 28 pts` &nbsp;·&nbsp; [💬 7 comments](https://news.ycombinator.com/item?id=50932572) &nbsp;·&nbsp; <sub>by ersinesen</sub>
+- **[OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM](https://opencode.ai/changelog/v2.6.0)**
+  `▲ 599 pts` &nbsp;·&nbsp; [💬 305 comments](https://news.ycombinator.com/item?id=50936753) &nbsp;·&nbsp; <sub>by wondersky</sub>
 
-- **[Own Your Phone](https://www.ownyourphone.org/)**
-  `▲ 1191 pts` &nbsp;·&nbsp; [💬 313 comments](https://news.ycombinator.com/item?id=50925154) &nbsp;·&nbsp; <sub>by todsacerdoti</sub>
+- **[Claude Conjectures](https://www.anthropic.com/conjectures)**
+  `▲ 240 pts` &nbsp;·&nbsp; [💬 116 comments](https://news.ycombinator.com/item?id=50938868) &nbsp;·&nbsp; <sub>by acossta</sub>
 
-- **[2027 is prime year](https://community.wolfram.com/t/2027-is-prime-year/28811)**
-  `▲ 63 pts` &nbsp;·&nbsp; [💬 9 comments](https://news.ycombinator.com/item?id=50877720) &nbsp;·&nbsp; <sub>by antononcube</sub>
+- **[Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177)**
+  `▲ 467 pts` &nbsp;·&nbsp; [💬 170 comments](https://news.ycombinator.com/item?id=50936177) &nbsp;·&nbsp; <sub>by natezwe</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
 - **[Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/)**
-  `▲ 283 pts` &nbsp;·&nbsp; [💬 63 comments](https://news.ycombinator.com/item?id=50927560) &nbsp;·&nbsp; <sub>by pmandelstein</sub>
+  `▲ 462 pts` &nbsp;·&nbsp; [💬 131 comments](https://news.ycombinator.com/item?id=50927560) &nbsp;·&nbsp; <sub>by pmandelstein</sub>
 
-- **[Show HN: Math 3.0 – Math textbooks with Lean](https://math3.tamnd.com/)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50932503) &nbsp;·&nbsp; <sub>by tamnd</sub>
+- **[Show HN: Free client-side SPF, DMARC, MX, and BIMI deliverability scanner](https://stacksolutions.dev/deliverability-test)**
+  `▲ 3 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50940602) &nbsp;·&nbsp; <sub>by StackShortlist</sub>
 
-- **[Show HN: Kycle, a free and open-source window switcher for macOS](https://kycle.app/)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50932282) &nbsp;·&nbsp; <sub>by amanthanvi</sub>
+- **[Show HN: Political personality test to show you news in and out of your bubble](https://pressaudit.org/free-political-personality-test)**
+  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50940413) &nbsp;·&nbsp; <sub>by SLHamlet</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
+- **[Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177)**
+  `▲ 467 pts` &nbsp;·&nbsp; [💬 170 comments](https://news.ycombinator.com/item?id=50936177) &nbsp;·&nbsp; <sub>by natezwe</sub>
+
+- **[Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107)**
+  `▲ 608 pts` &nbsp;·&nbsp; [💬 294 comments](https://news.ycombinator.com/item?id=50933107) &nbsp;·&nbsp; <sub>by busssard</sub>
+
 - **[Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)**
-  `▲ 1478 pts` &nbsp;·&nbsp; [💬 579 comments](https://news.ycombinator.com/item?id=50927980) &nbsp;·&nbsp; <sub>by slopinthebag</sub>
-
-- **[I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814)**
-  `▲ 1515 pts` &nbsp;·&nbsp; [💬 685 comments](https://news.ycombinator.com/item?id=50927814) &nbsp;·&nbsp; <sub>by pupppet</sub>
-
-- **[Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326)**
-  `▲ 417 pts` &nbsp;·&nbsp; [💬 336 comments](https://news.ycombinator.com/item?id=50908326) &nbsp;·&nbsp; <sub>by ex-aws-dude</sub>
+  `▲ 2395 pts` &nbsp;·&nbsp; [💬 970 comments](https://news.ycombinator.com/item?id=50927980) &nbsp;·&nbsp; <sub>by slopinthebag</sub>
 
 ---
 
