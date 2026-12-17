@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) HACKER NEWS PULSE &nbsp;|&nbsp; AUTOMATED DAILY DIGEST</b></code></p>
-  <h1><b>HN PULSE // 2026-12-16</b></h1>
+  <h1><b>HN PULSE // 2026-12-17</b></h1>
   <p>Curated developer intelligence, trending engineering debates, and community showcases.</p>
 </div>
 
@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
+- **[Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)**
+  `▲ 1478 pts` &nbsp;·&nbsp; [💬 579 comments](https://news.ycombinator.com/item?id=50927980) &nbsp;·&nbsp; <sub>by slopinthebag</sub>
+
 - **[The end of Anna's Archive](https://annas-archive.gl/)**
-  `▲ 1657 pts` &nbsp;·&nbsp; [💬 371 comments](https://news.ycombinator.com/item?id=50924202) &nbsp;·&nbsp; <sub>by jarboot</sub>
+  `▲ 3126 pts` &nbsp;·&nbsp; [💬 746 comments](https://news.ycombinator.com/item?id=50924202) &nbsp;·&nbsp; <sub>by jarboot</sub>
 
-- **[Own Your Phone Initiative](https://www.ownyourphone.org/)**
-  `▲ 363 pts` &nbsp;·&nbsp; [💬 114 comments](https://news.ycombinator.com/item?id=50925154) &nbsp;·&nbsp; <sub>by todsacerdoti</sub>
+- **[Our buildings have grown uglier](https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture)**
+  `▲ 28 pts` &nbsp;·&nbsp; [💬 7 comments](https://news.ycombinator.com/item?id=50932572) &nbsp;·&nbsp; <sub>by ersinesen</sub>
 
-- **[Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)**
-  `▲ 149 pts` &nbsp;·&nbsp; [💬 55 comments](https://news.ycombinator.com/item?id=50925298) &nbsp;·&nbsp; <sub>by acossta</sub>
+- **[Own Your Phone](https://www.ownyourphone.org/)**
+  `▲ 1191 pts` &nbsp;·&nbsp; [💬 313 comments](https://news.ycombinator.com/item?id=50925154) &nbsp;·&nbsp; <sub>by todsacerdoti</sub>
 
-- **[Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)**
-  `▲ 216 pts` &nbsp;·&nbsp; [💬 65 comments](https://news.ycombinator.com/item?id=50924548) &nbsp;·&nbsp; <sub>by MrFinch</sub>
-
-- **[Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/)**
-  `▲ 174 pts` &nbsp;·&nbsp; [💬 51 comments](https://news.ycombinator.com/item?id=50923985) &nbsp;·&nbsp; <sub>by wondersky</sub>
+- **[2027 is prime year](https://community.wolfram.com/t/2027-is-prime-year/28811)**
+  `▲ 63 pts` &nbsp;·&nbsp; [💬 9 comments](https://news.ycombinator.com/item?id=50877720) &nbsp;·&nbsp; <sub>by antononcube</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: A relief map you can pour water on](https://tactile.earth/cloudburst/)**
-  `▲ 51 pts` &nbsp;·&nbsp; [💬 11 comments](https://news.ycombinator.com/item?id=50924255) &nbsp;·&nbsp; <sub>by andyszy</sub>
+- **[Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/)**
+  `▲ 283 pts` &nbsp;·&nbsp; [💬 63 comments](https://news.ycombinator.com/item?id=50927560) &nbsp;·&nbsp; <sub>by pmandelstein</sub>
 
-- **[Show HN: WinGlide – Automate Windows apps without hijacking your mouse](https://github.com/Lkkisme/winglide)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50927060) &nbsp;·&nbsp; <sub>by lkk751126</sub>
+- **[Show HN: Math 3.0 – Math textbooks with Lean](https://math3.tamnd.com/)**
+  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50932503) &nbsp;·&nbsp; <sub>by tamnd</sub>
 
-- **[Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound](https://sparkyniner.github.io/undertone/)**
-  `▲ 119 pts` &nbsp;·&nbsp; [💬 28 comments](https://news.ycombinator.com/item?id=50914988) &nbsp;·&nbsp; <sub>by 1sairajbalaji</sub>
+- **[Show HN: Kycle, a free and open-source window switcher for macOS](https://kycle.app/)**
+  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50932282) &nbsp;·&nbsp; <sub>by amanthanvi</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
+- **[Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)**
+  `▲ 1478 pts` &nbsp;·&nbsp; [💬 579 comments](https://news.ycombinator.com/item?id=50927980) &nbsp;·&nbsp; <sub>by slopinthebag</sub>
+
+- **[I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814)**
+  `▲ 1515 pts` &nbsp;·&nbsp; [💬 685 comments](https://news.ycombinator.com/item?id=50927814) &nbsp;·&nbsp; <sub>by pupppet</sub>
+
 - **[Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326)**
-  `▲ 410 pts` &nbsp;·&nbsp; [💬 334 comments](https://news.ycombinator.com/item?id=50908326) &nbsp;·&nbsp; <sub>by ex-aws-dude</sub>
-
-- **[Canadian Bill C-22 (Lawful Access Act): Is Tailscale at Risk?](https://news.ycombinator.com/item?id=50926740)**
-  `▲ 4 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50926740) &nbsp;·&nbsp; <sub>by scblzn</sub>
-
-- **[Ask HN: Why is there such glee for AI subsuming humanity?](https://news.ycombinator.com/item?id=50922488)**
-  `▲ 129 pts` &nbsp;·&nbsp; [💬 193 comments](https://news.ycombinator.com/item?id=50922488) &nbsp;·&nbsp; <sub>by bubblegumcrisis</sub>
+  `▲ 417 pts` &nbsp;·&nbsp; [💬 336 comments](https://news.ycombinator.com/item?id=50908326) &nbsp;·&nbsp; <sub>by ex-aws-dude</sub>
 
 ---
 
