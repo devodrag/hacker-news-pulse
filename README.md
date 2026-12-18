@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[The Hacker News community in your city](https://meet.hn)**
-  `▲ 315 pts` &nbsp;·&nbsp; [💬 81 comments](https://news.ycombinator.com/item?id=50947153) &nbsp;·&nbsp; <sub>by so-cal-schemer</sub>
+- **[Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)**
+  `▲ 307 pts` &nbsp;·&nbsp; [💬 120 comments](https://news.ycombinator.com/item?id=50955002) &nbsp;·&nbsp; <sub>by rendx</sub>
 
-- **[NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)**
-  `▲ 170 pts` &nbsp;·&nbsp; [💬 47 comments](https://news.ycombinator.com/item?id=50947421) &nbsp;·&nbsp; <sub>by goodburb</sub>
+- **[M 7.1 – East of Hokkaido, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive)**
+  `▲ 53 pts` &nbsp;·&nbsp; [💬 7 comments](https://news.ycombinator.com/item?id=50955630) &nbsp;·&nbsp; <sub>by mikhael</sub>
 
-- **[Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)**
-  `▲ 1338 pts` &nbsp;·&nbsp; [💬 336 comments](https://news.ycombinator.com/item?id=50940325) &nbsp;·&nbsp; <sub>by terramex</sub>
+- **[GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)**
+  `▲ 270 pts` &nbsp;·&nbsp; [💬 109 comments](https://news.ycombinator.com/item?id=50953208) &nbsp;·&nbsp; <sub>by ilkkao</sub>
 
-- **[Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)**
-  `▲ 1478 pts` &nbsp;·&nbsp; [💬 410 comments](https://news.ycombinator.com/item?id=50936183) &nbsp;·&nbsp; <sub>by laurex</sub>
+- **[Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo)**
+  `▲ 250 pts` &nbsp;·&nbsp; [💬 53 comments](https://news.ycombinator.com/item?id=50951711) &nbsp;·&nbsp; <sub>by chalmovsky</sub>
 
-- **[Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)**
-  `▲ 85 pts` &nbsp;·&nbsp; [💬 41 comments](https://news.ycombinator.com/item?id=50947359) &nbsp;·&nbsp; <sub>by bigwhite</sub>
+- **[Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)**
+  `▲ 366 pts` &nbsp;·&nbsp; [💬 322 comments](https://news.ycombinator.com/item?id=50953587) &nbsp;·&nbsp; <sub>by _hmj</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
+- **[Show HN: OCR Arena, the fastest way to benchmark OCR](https://www.ocrarena.ai)**
+  `▲ 5 pts` &nbsp;·&nbsp; [💬 2 comments](https://news.ycombinator.com/item?id=50955089) &nbsp;·&nbsp; <sub>by vdub</sub>
+
 - **[Show HN: Fredrin.com – The Multiplayer Software Factory](https://www.fredrin.com)**
-  `▲ 3 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50948678) &nbsp;·&nbsp; <sub>by jaequery</sub>
+  `▲ 40 pts` &nbsp;·&nbsp; [💬 34 comments](https://news.ycombinator.com/item?id=50948678) &nbsp;·&nbsp; <sub>by jaequery</sub>
 
-- **[Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)**
-  `▲ 67 pts` &nbsp;·&nbsp; [💬 20 comments](https://news.ycombinator.com/item?id=50944081) &nbsp;·&nbsp; <sub>by FedNazar</sub>
-
-- **[Show HN: Whiteboard (YC W26) – code review for the 10k-line PR](https://whiteboard.build/)**
-  `▲ 49 pts` &nbsp;·&nbsp; [💬 19 comments](https://news.ycombinator.com/item?id=50941287) &nbsp;·&nbsp; <sub>by sidharthkmenon</sub>
+- **[Show HN: Kelvin – PCB design in Rust, opens and saves KiCad 10 files](https://github.com/hridaya423/kelvin)**
+  `▲ 4 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50954255) &nbsp;·&nbsp; <sub>by hridyaagrawal</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
+- **[Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472)**
+  `▲ 239 pts` &nbsp;·&nbsp; [💬 118 comments](https://news.ycombinator.com/item?id=50950472) &nbsp;·&nbsp; <sub>by sirobg</sub>
+
+- **[Ask HN: What is the point of LICENCE in AI age?](https://news.ycombinator.com/item?id=50954030)**
+  `▲ 74 pts` &nbsp;·&nbsp; [💬 95 comments](https://news.ycombinator.com/item?id=50954030) &nbsp;·&nbsp; <sub>by p-o</sub>
+
 - **[Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177)**
-  `▲ 706 pts` &nbsp;·&nbsp; [💬 280 comments](https://news.ycombinator.com/item?id=50936177) &nbsp;·&nbsp; <sub>by natezwe</sub>
-
-- **[Ask HN: What diagrams are good for TUI?](https://news.ycombinator.com/item?id=50947345)**
-  `▲ 10 pts` &nbsp;·&nbsp; [💬 3 comments](https://news.ycombinator.com/item?id=50947345) &nbsp;·&nbsp; <sub>by iaziz786</sub>
-
-- **[Ask HN: How should I securely shred documents now?](https://news.ycombinator.com/item?id=50939678)**
-  `▲ 45 pts` &nbsp;·&nbsp; [💬 114 comments](https://news.ycombinator.com/item?id=50939678) &nbsp;·&nbsp; <sub>by memset</sub>
+  `▲ 753 pts` &nbsp;·&nbsp; [💬 313 comments](https://news.ycombinator.com/item?id=50936177) &nbsp;·&nbsp; <sub>by natezwe</sub>
 
 ---
 
