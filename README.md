@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) HACKER NEWS PULSE &nbsp;|&nbsp; AUTOMATED DAILY DIGEST</b></code></p>
-  <h1><b>HN PULSE // 2026-12-18</b></h1>
+  <h1><b>HN PULSE // 2026-12-19</b></h1>
   <p>Curated developer intelligence, trending engineering debates, and community showcases.</p>
 </div>
 
@@ -9,45 +9,45 @@
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
 - **[Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)**
-  `▲ 307 pts` &nbsp;·&nbsp; [💬 120 comments](https://news.ycombinator.com/item?id=50955002) &nbsp;·&nbsp; <sub>by rendx</sub>
+  `▲ 1096 pts` &nbsp;·&nbsp; [💬 305 comments](https://news.ycombinator.com/item?id=50955002) &nbsp;·&nbsp; <sub>by rendx</sub>
 
-- **[M 7.1 – East of Hokkaido, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive)**
-  `▲ 53 pts` &nbsp;·&nbsp; [💬 7 comments](https://news.ycombinator.com/item?id=50955630) &nbsp;·&nbsp; <sub>by mikhael</sub>
+- **[Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)**
+  `▲ 512 pts` &nbsp;·&nbsp; [💬 158 comments](https://news.ycombinator.com/item?id=50957517) &nbsp;·&nbsp; <sub>by giancarlostoro</sub>
 
-- **[GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)**
-  `▲ 270 pts` &nbsp;·&nbsp; [💬 109 comments](https://news.ycombinator.com/item?id=50953208) &nbsp;·&nbsp; <sub>by ilkkao</sub>
-
-- **[Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo)**
-  `▲ 250 pts` &nbsp;·&nbsp; [💬 53 comments](https://news.ycombinator.com/item?id=50951711) &nbsp;·&nbsp; <sub>by chalmovsky</sub>
+- **[Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)**
+  `▲ 207 pts` &nbsp;·&nbsp; [💬 114 comments](https://news.ycombinator.com/item?id=50960211) &nbsp;·&nbsp; <sub>by cwaffles</sub>
 
 - **[Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)**
-  `▲ 366 pts` &nbsp;·&nbsp; [💬 322 comments](https://news.ycombinator.com/item?id=50953587) &nbsp;·&nbsp; <sub>by _hmj</sub>
+  `▲ 679 pts` &nbsp;·&nbsp; [💬 555 comments](https://news.ycombinator.com/item?id=50953587) &nbsp;·&nbsp; <sub>by _hmj</sub>
+
+- **[Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)**
+  `▲ 210 pts` &nbsp;·&nbsp; [💬 61 comments](https://news.ycombinator.com/item?id=50960937) &nbsp;·&nbsp; <sub>by qwertyforce</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: OCR Arena, the fastest way to benchmark OCR](https://www.ocrarena.ai)**
-  `▲ 5 pts` &nbsp;·&nbsp; [💬 2 comments](https://news.ycombinator.com/item?id=50955089) &nbsp;·&nbsp; <sub>by vdub</sub>
+- **[Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)**
+  `▲ 293 pts` &nbsp;·&nbsp; [💬 91 comments](https://news.ycombinator.com/item?id=50956530) &nbsp;·&nbsp; <sub>by V3sr</sub>
+
+- **[Show HN: ML News – Hacker News for machine learning related content](https://mlnews.fyi/)**
+  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50962553) &nbsp;·&nbsp; <sub>by FailMore</sub>
 
 - **[Show HN: Fredrin.com – The Multiplayer Software Factory](https://www.fredrin.com)**
-  `▲ 40 pts` &nbsp;·&nbsp; [💬 34 comments](https://news.ycombinator.com/item?id=50948678) &nbsp;·&nbsp; <sub>by jaequery</sub>
-
-- **[Show HN: Kelvin – PCB design in Rust, opens and saves KiCad 10 files](https://github.com/hridaya423/kelvin)**
-  `▲ 4 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50954255) &nbsp;·&nbsp; <sub>by hridyaagrawal</sub>
+  `▲ 48 pts` &nbsp;·&nbsp; [💬 35 comments](https://news.ycombinator.com/item?id=50948678) &nbsp;·&nbsp; <sub>by jaequery</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
+- **[Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)**
+  `▲ 210 pts` &nbsp;·&nbsp; [💬 61 comments](https://news.ycombinator.com/item?id=50960937) &nbsp;·&nbsp; <sub>by qwertyforce</sub>
+
 - **[Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472)**
-  `▲ 239 pts` &nbsp;·&nbsp; [💬 118 comments](https://news.ycombinator.com/item?id=50950472) &nbsp;·&nbsp; <sub>by sirobg</sub>
+  `▲ 345 pts` &nbsp;·&nbsp; [💬 144 comments](https://news.ycombinator.com/item?id=50950472) &nbsp;·&nbsp; <sub>by sirobg</sub>
 
-- **[Ask HN: What is the point of LICENCE in AI age?](https://news.ycombinator.com/item?id=50954030)**
-  `▲ 74 pts` &nbsp;·&nbsp; [💬 95 comments](https://news.ycombinator.com/item?id=50954030) &nbsp;·&nbsp; <sub>by p-o</sub>
-
-- **[Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177)**
-  `▲ 753 pts` &nbsp;·&nbsp; [💬 313 comments](https://news.ycombinator.com/item?id=50936177) &nbsp;·&nbsp; <sub>by natezwe</sub>
+- **[Ask HN: Intentional Typos on HN?](https://news.ycombinator.com/item?id=50953555)**
+  `▲ 81 pts` &nbsp;·&nbsp; [💬 164 comments](https://news.ycombinator.com/item?id=50953555) &nbsp;·&nbsp; <sub>by dw1014</sub>
 
 ---
 
