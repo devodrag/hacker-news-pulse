@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)**
-  `▲ 1096 pts` &nbsp;·&nbsp; [💬 305 comments](https://news.ycombinator.com/item?id=50955002) &nbsp;·&nbsp; <sub>by rendx</sub>
+- **[Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc)**
+  `▲ 773 pts` &nbsp;·&nbsp; [💬 237 comments](https://news.ycombinator.com/item?id=50966598) &nbsp;·&nbsp; <sub>by grej</sub>
 
-- **[Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)**
-  `▲ 512 pts` &nbsp;·&nbsp; [💬 158 comments](https://news.ycombinator.com/item?id=50957517) &nbsp;·&nbsp; <sub>by giancarlostoro</sub>
+- **[Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)**
+  `▲ 29 pts` &nbsp;·&nbsp; [💬 5 comments](https://news.ycombinator.com/item?id=50967977) &nbsp;·&nbsp; <sub>by todsacerdoti</sub>
 
-- **[Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)**
-  `▲ 207 pts` &nbsp;·&nbsp; [💬 114 comments](https://news.ycombinator.com/item?id=50960211) &nbsp;·&nbsp; <sub>by cwaffles</sub>
+- **[UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her)**
+  `▲ 237 pts` &nbsp;·&nbsp; [💬 127 comments](https://news.ycombinator.com/item?id=50928555) &nbsp;·&nbsp; <sub>by gnabgib</sub>
 
-- **[Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)**
-  `▲ 679 pts` &nbsp;·&nbsp; [💬 555 comments](https://news.ycombinator.com/item?id=50953587) &nbsp;·&nbsp; <sub>by _hmj</sub>
+- **[Capitalism and Inefficient Consumption](https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html)**
+  `▲ 19 pts` &nbsp;·&nbsp; [💬 3 comments](https://news.ycombinator.com/item?id=50968231) &nbsp;·&nbsp; <sub>by momentmaker</sub>
 
-- **[Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)**
-  `▲ 210 pts` &nbsp;·&nbsp; [💬 61 comments](https://news.ycombinator.com/item?id=50960937) &nbsp;·&nbsp; <sub>by qwertyforce</sub>
+- **[Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)**
+  `▲ 1088 pts` &nbsp;·&nbsp; [💬 433 comments](https://news.ycombinator.com/item?id=50965083) &nbsp;·&nbsp; <sub>by fauigerzigerk</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
 - **[Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)**
-  `▲ 293 pts` &nbsp;·&nbsp; [💬 91 comments](https://news.ycombinator.com/item?id=50956530) &nbsp;·&nbsp; <sub>by V3sr</sub>
+  `▲ 399 pts` &nbsp;·&nbsp; [💬 114 comments](https://news.ycombinator.com/item?id=50956530) &nbsp;·&nbsp; <sub>by V3sr</sub>
 
-- **[Show HN: ML News – Hacker News for machine learning related content](https://mlnews.fyi/)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50962553) &nbsp;·&nbsp; <sub>by FailMore</sub>
+- **[Show HN: Pkgpls–coding agents fix missing Linux packages without guessing names](https://github.com/lucas-gonzales-dev/pkgpls)**
+  `▲ 3 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50967659) &nbsp;·&nbsp; <sub>by lucasgonzalesde</sub>
 
-- **[Show HN: Fredrin.com – The Multiplayer Software Factory](https://www.fredrin.com)**
-  `▲ 48 pts` &nbsp;·&nbsp; [💬 35 comments](https://news.ycombinator.com/item?id=50948678) &nbsp;·&nbsp; <sub>by jaequery</sub>
+- **[Show HN: Clumsy's Tensor, A hackable vendor-neutral heterogeneous tensor library](https://github.com/Wireless4024/clumsy-tensor)**
+  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50967440) &nbsp;·&nbsp; <sub>by wireless4024</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
+- **[Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353)**
+  `▲ 44 pts` &nbsp;·&nbsp; [💬 14 comments](https://news.ycombinator.com/item?id=50968353) &nbsp;·&nbsp; <sub>by f6v</sub>
+
+- **[Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)**
+  `▲ 861 pts` &nbsp;·&nbsp; [💬 266 comments](https://news.ycombinator.com/item?id=50962809) &nbsp;·&nbsp; <sub>by 0-day</sub>
+
 - **[Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)**
-  `▲ 210 pts` &nbsp;·&nbsp; [💬 61 comments](https://news.ycombinator.com/item?id=50960937) &nbsp;·&nbsp; <sub>by qwertyforce</sub>
-
-- **[Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472)**
-  `▲ 345 pts` &nbsp;·&nbsp; [💬 144 comments](https://news.ycombinator.com/item?id=50950472) &nbsp;·&nbsp; <sub>by sirobg</sub>
-
-- **[Ask HN: Intentional Typos on HN?](https://news.ycombinator.com/item?id=50953555)**
-  `▲ 81 pts` &nbsp;·&nbsp; [💬 164 comments](https://news.ycombinator.com/item?id=50953555) &nbsp;·&nbsp; <sub>by dw1014</sub>
+  `▲ 385 pts` &nbsp;·&nbsp; [💬 145 comments](https://news.ycombinator.com/item?id=50960937) &nbsp;·&nbsp; <sub>by qwertyforce</sub>
 
 ---
 
