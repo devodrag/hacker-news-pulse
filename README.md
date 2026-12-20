@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)**
-  `▲ 361 pts` &nbsp;·&nbsp; [💬 146 comments](https://news.ycombinator.com/item?id=50972876) &nbsp;·&nbsp; <sub>by ethicsNotFound</sub>
+- **[3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)**
+  `▲ 52 pts` &nbsp;·&nbsp; [💬 15 comments](https://news.ycombinator.com/item?id=50979897) &nbsp;·&nbsp; <sub>by anigbrowl</sub>
 
-- **[The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628)**
-  `▲ 49 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50929628) &nbsp;·&nbsp; <sub>by Rochus</sub>
+- **[Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)**
+  `▲ 78 pts` &nbsp;·&nbsp; [💬 2 comments](https://news.ycombinator.com/item?id=50952276) &nbsp;·&nbsp; <sub>by ModelForge</sub>
 
-- **[TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)**
-  `▲ 35 pts` &nbsp;·&nbsp; [💬 1 comments](https://news.ycombinator.com/item?id=50974454) &nbsp;·&nbsp; <sub>by colinmcd</sub>
+- **[Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)**
+  `▲ 59 pts` &nbsp;·&nbsp; [💬 107 comments](https://news.ycombinator.com/item?id=50977627) &nbsp;·&nbsp; <sub>by csomar</sub>
 
-- **[Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)**
-  `▲ 1440 pts` &nbsp;·&nbsp; [💬 457 comments](https://news.ycombinator.com/item?id=50968353) &nbsp;·&nbsp; <sub>by f6v</sub>
+- **[Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)**
+  `▲ 329 pts` &nbsp;·&nbsp; [💬 158 comments](https://news.ycombinator.com/item?id=50975131) &nbsp;·&nbsp; <sub>by johndamaia</sub>
 
-- **[The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)**
-  `▲ 247 pts` &nbsp;·&nbsp; [💬 205 comments](https://news.ycombinator.com/item?id=50972208) &nbsp;·&nbsp; <sub>by aghuang</sub>
+- **[A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)**
+  `▲ 13 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50979750) &nbsp;·&nbsp; <sub>by todsacerdoti</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)**
-  `▲ 70 pts` &nbsp;·&nbsp; [💬 16 comments](https://news.ycombinator.com/item?id=50972864) &nbsp;·&nbsp; <sub>by coderion</sub>
+- **[Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)**
+  `▲ 329 pts` &nbsp;·&nbsp; [💬 158 comments](https://news.ycombinator.com/item?id=50975131) &nbsp;·&nbsp; <sub>by johndamaia</sub>
 
-- **[Show HN: Color Matching Game – How accurately can you mix colors by eye?](https://colormatchinggame.app/)**
-  `▲ 9 pts` &nbsp;·&nbsp; [💬 4 comments](https://news.ycombinator.com/item?id=50972852) &nbsp;·&nbsp; <sub>by zhifenzhu</sub>
+- **[Show HN: Tiny Camera with Lidar and SLAM for drones and robots](https://mightycamera.com/pro)**
+  `▲ 158 pts` &nbsp;·&nbsp; [💬 49 comments](https://news.ycombinator.com/item?id=50939404) &nbsp;·&nbsp; <sub>by asadm</sub>
 
-- **[Show HN: Infinite Christmas Tree Zoom](https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ)**
-  `▲ 14 pts` &nbsp;·&nbsp; [💬 8 comments](https://news.ycombinator.com/item?id=50970661) &nbsp;·&nbsp; <sub>by antoineMoPa</sub>
+- **[Show HN: I designed a nonogram-crossword hybrid to improve my kid's handwriting](https://nounogram.com/)**
+  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50980259) &nbsp;·&nbsp; <sub>by kristjan</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
-- **[The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628)**
-  `▲ 49 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50929628) &nbsp;·&nbsp; <sub>by Rochus</sub>
+- **[Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)**
+  `▲ 59 pts` &nbsp;·&nbsp; [💬 107 comments](https://news.ycombinator.com/item?id=50977627) &nbsp;·&nbsp; <sub>by csomar</sub>
 
 - **[Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)**
-  `▲ 1440 pts` &nbsp;·&nbsp; [💬 457 comments](https://news.ycombinator.com/item?id=50968353) &nbsp;·&nbsp; <sub>by f6v</sub>
+  `▲ 1750 pts` &nbsp;·&nbsp; [💬 519 comments](https://news.ycombinator.com/item?id=50968353) &nbsp;·&nbsp; <sub>by f6v</sub>
 
-- **[Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901)**
-  `▲ 652 pts` &nbsp;·&nbsp; [💬 111 comments](https://news.ycombinator.com/item?id=50968901) &nbsp;·&nbsp; <sub>by neya</sub>
+- **[The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628)**
+  `▲ 141 pts` &nbsp;·&nbsp; [💬 15 comments](https://news.ycombinator.com/item?id=50929628) &nbsp;·&nbsp; <sub>by Rochus</sub>
 
 ---
 
