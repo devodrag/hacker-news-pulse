@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/)**
-  `▲ 82 pts` &nbsp;·&nbsp; [💬 22 comments](https://news.ycombinator.com/item?id=50952351) &nbsp;·&nbsp; <sub>by jgrodziski</sub>
+- **[Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)**
+  `▲ 723 pts` &nbsp;·&nbsp; [💬 706 comments](https://news.ycombinator.com/item?id=50995718) &nbsp;·&nbsp; <sub>by _hmj</sub>
 
-- **[Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)**
-  `▲ 4 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50988234) &nbsp;·&nbsp; <sub>by robin_reala</sub>
+- **[Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces)**
+  `▲ 262 pts` &nbsp;·&nbsp; [💬 78 comments](https://news.ycombinator.com/item?id=50997088) &nbsp;·&nbsp; <sub>by davidyli</sub>
 
-- **[Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens)**
-  `▲ 204 pts` &nbsp;·&nbsp; [💬 72 comments](https://news.ycombinator.com/item?id=50983461) &nbsp;·&nbsp; <sub>by tomclancy</sub>
+- **[Starship Flight 16](https://www.spacex.com/launches/starship-flight-16)**
+  `▲ 118 pts` &nbsp;·&nbsp; [💬 38 comments](https://news.ycombinator.com/item?id=50997451) &nbsp;·&nbsp; <sub>by runningmike</sub>
 
-- **[Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)**
-  `▲ 587 pts` &nbsp;·&nbsp; [💬 1217 comments](https://news.ycombinator.com/item?id=50977627) &nbsp;·&nbsp; <sub>by csomar</sub>
+- **[Pi Roam](https://pi.dev/roam)**
+  `▲ 579 pts` &nbsp;·&nbsp; [💬 169 comments](https://news.ycombinator.com/item?id=50993391) &nbsp;·&nbsp; <sub>by warthog</sub>
 
-- **[Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)**
-  `▲ 469 pts` &nbsp;·&nbsp; [💬 53 comments](https://news.ycombinator.com/item?id=50952276) &nbsp;·&nbsp; <sub>by ModelForge</sub>
+- **[Portugal's largest bank shuts website and app after cyberattack](https://www.cgd.pt/)**
+  `▲ 87 pts` &nbsp;·&nbsp; [💬 32 comments](https://news.ycombinator.com/item?id=50997270) &nbsp;·&nbsp; <sub>by pranshuchittora</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: Hermes Studio (3D DES, crowd, and experimental fire/smoke simulator)](https://github.com/SouKot/HERMES-Studio)**
-  `▲ 4 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50986668) &nbsp;·&nbsp; <sub>by sourabh141984</sub>
+- **[Show HN: I built an HTML tool that decodes HN comment history](https://abixb.github.io/hindsight/)**
+  `▲ 17 pts` &nbsp;·&nbsp; [💬 10 comments](https://news.ycombinator.com/item?id=50983680) &nbsp;·&nbsp; <sub>by abixb</sub>
 
-- **[Show HN: Which way should your coffee lid hole point?](https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html)**
-  `▲ 72 pts` &nbsp;·&nbsp; [💬 47 comments](https://news.ycombinator.com/item?id=50952125) &nbsp;·&nbsp; <sub>by msuvakov</sub>
+- **[Show HN: Decomping a compiler family to make the ultimate Dreamcast decomp tool](https://github.com/reshaped/kodachi)**
+  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50998181) &nbsp;·&nbsp; <sub>by krmayer</sub>
 
-- **[Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)**
-  `▲ 461 pts` &nbsp;·&nbsp; [💬 199 comments](https://news.ycombinator.com/item?id=50975131) &nbsp;·&nbsp; <sub>by johndamaia</sub>
+- **[Show HN: Assert – A new way to review software](https://news.ycombinator.com/item?id=50957838)**
+  `▲ 54 pts` &nbsp;·&nbsp; [💬 37 comments](https://news.ycombinator.com/item?id=50957838) &nbsp;·&nbsp; <sub>by devinplumb</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
-- **[Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)**
-  `▲ 587 pts` &nbsp;·&nbsp; [💬 1217 comments](https://news.ycombinator.com/item?id=50977627) &nbsp;·&nbsp; <sub>by csomar</sub>
+- **[Tell HN: Google Search syndication hearing is on live now](https://news.ycombinator.com/item?id=50997356)**
+  `▲ 23 pts` &nbsp;·&nbsp; [💬 5 comments](https://news.ycombinator.com/item?id=50997356) &nbsp;·&nbsp; <sub>by chris_f</sub>
 
-- **[Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)](https://news.ycombinator.com/item?id=50983558)**
-  `▲ 97 pts` &nbsp;·&nbsp; [💬 34 comments](https://news.ycombinator.com/item?id=50983558) &nbsp;·&nbsp; <sub>by bienestre</sub>
+- **[Ask HN: What are criminals using for AI hacking?](https://news.ycombinator.com/item?id=50998191)**
+  `▲ 2 pts` &nbsp;·&nbsp; [💬 2 comments](https://news.ycombinator.com/item?id=50998191) &nbsp;·&nbsp; <sub>by otherayden</sub>
 
-- **[Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)**
-  `▲ 1853 pts` &nbsp;·&nbsp; [💬 551 comments](https://news.ycombinator.com/item?id=50968353) &nbsp;·&nbsp; <sub>by f6v</sub>
+- **[Ask HN: So, where is all the improvement?](https://news.ycombinator.com/item?id=50993690)**
+  `▲ 276 pts` &nbsp;·&nbsp; [💬 350 comments](https://news.ycombinator.com/item?id=50993690) &nbsp;·&nbsp; <sub>by d--b</sub>
 
 ---
 
