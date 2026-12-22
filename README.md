@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) HACKER NEWS PULSE &nbsp;|&nbsp; AUTOMATED DAILY DIGEST</b></code></p>
-  <h1><b>HN PULSE // 2026-12-21</b></h1>
+  <h1><b>HN PULSE // 2026-12-22</b></h1>
   <p>Curated developer intelligence, trending engineering debates, and community showcases.</p>
 </div>
 
@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)**
-  `▲ 723 pts` &nbsp;·&nbsp; [💬 706 comments](https://news.ycombinator.com/item?id=50995718) &nbsp;·&nbsp; <sub>by _hmj</sub>
+- **[Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)**
+  `▲ 552 pts` &nbsp;·&nbsp; [💬 147 comments](https://news.ycombinator.com/item?id=51002442) &nbsp;·&nbsp; <sub>by hoodied</sub>
 
-- **[Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces)**
-  `▲ 262 pts` &nbsp;·&nbsp; [💬 78 comments](https://news.ycombinator.com/item?id=50997088) &nbsp;·&nbsp; <sub>by davidyli</sub>
+- **["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)**
+  `▲ 2033 pts` &nbsp;·&nbsp; [💬 586 comments](https://news.ycombinator.com/item?id=50999227) &nbsp;·&nbsp; <sub>by ubutler</sub>
 
-- **[Starship Flight 16](https://www.spacex.com/launches/starship-flight-16)**
-  `▲ 118 pts` &nbsp;·&nbsp; [💬 38 comments](https://news.ycombinator.com/item?id=50997451) &nbsp;·&nbsp; <sub>by runningmike</sub>
+- **[DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)**
+  `▲ 657 pts` &nbsp;·&nbsp; [💬 273 comments](https://news.ycombinator.com/item?id=51000839) &nbsp;·&nbsp; <sub>by 0xbadcafebee</sub>
 
-- **[Pi Roam](https://pi.dev/roam)**
-  `▲ 579 pts` &nbsp;·&nbsp; [💬 169 comments](https://news.ycombinator.com/item?id=50993391) &nbsp;·&nbsp; <sub>by warthog</sub>
+- **[Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)**
+  `▲ 278 pts` &nbsp;·&nbsp; [💬 148 comments](https://news.ycombinator.com/item?id=51002896) &nbsp;·&nbsp; <sub>by fnoef</sub>
 
-- **[Portugal's largest bank shuts website and app after cyberattack](https://www.cgd.pt/)**
-  `▲ 87 pts` &nbsp;·&nbsp; [💬 32 comments](https://news.ycombinator.com/item?id=50997270) &nbsp;·&nbsp; <sub>by pranshuchittora</sub>
+- **[Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)**
+  `▲ 587 pts` &nbsp;·&nbsp; [💬 114 comments](https://news.ycombinator.com/item?id=51000756) &nbsp;·&nbsp; <sub>by tocariimaa</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: I built an HTML tool that decodes HN comment history](https://abixb.github.io/hindsight/)**
-  `▲ 17 pts` &nbsp;·&nbsp; [💬 10 comments](https://news.ycombinator.com/item?id=50983680) &nbsp;·&nbsp; <sub>by abixb</sub>
+- **[Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/)**
+  `▲ 164 pts` &nbsp;·&nbsp; [💬 29 comments](https://news.ycombinator.com/item?id=50987780) &nbsp;·&nbsp; <sub>by janmo</sub>
 
-- **[Show HN: Decomping a compiler family to make the ultimate Dreamcast decomp tool](https://github.com/reshaped/kodachi)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=50998181) &nbsp;·&nbsp; <sub>by krmayer</sub>
+- **[Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)**
+  `▲ 160 pts` &nbsp;·&nbsp; [💬 34 comments](https://news.ycombinator.com/item?id=51000025) &nbsp;·&nbsp; <sub>by mesmertech</sub>
 
-- **[Show HN: Assert – A new way to review software](https://news.ycombinator.com/item?id=50957838)**
-  `▲ 54 pts` &nbsp;·&nbsp; [💬 37 comments](https://news.ycombinator.com/item?id=50957838) &nbsp;·&nbsp; <sub>by devinplumb</sub>
+- **[Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)**
+  `▲ 74 pts` &nbsp;·&nbsp; [💬 7 comments](https://news.ycombinator.com/item?id=51001491) &nbsp;·&nbsp; <sub>by kristopolous</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
-- **[Tell HN: Google Search syndication hearing is on live now](https://news.ycombinator.com/item?id=50997356)**
-  `▲ 23 pts` &nbsp;·&nbsp; [💬 5 comments](https://news.ycombinator.com/item?id=50997356) &nbsp;·&nbsp; <sub>by chris_f</sub>
+- **[Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)**
+  `▲ 278 pts` &nbsp;·&nbsp; [💬 148 comments](https://news.ycombinator.com/item?id=51002896) &nbsp;·&nbsp; <sub>by fnoef</sub>
 
-- **[Ask HN: What are criminals using for AI hacking?](https://news.ycombinator.com/item?id=50998191)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 2 comments](https://news.ycombinator.com/item?id=50998191) &nbsp;·&nbsp; <sub>by otherayden</sub>
+- **[I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)**
+  `▲ 267 pts` &nbsp;·&nbsp; [💬 31 comments](https://news.ycombinator.com/item?id=51002983) &nbsp;·&nbsp; <sub>by Can_K</sub>
 
-- **[Ask HN: So, where is all the improvement?](https://news.ycombinator.com/item?id=50993690)**
-  `▲ 276 pts` &nbsp;·&nbsp; [💬 350 comments](https://news.ycombinator.com/item?id=50993690) &nbsp;·&nbsp; <sub>by d--b</sub>
+- **[Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)**
+  `▲ 422 pts` &nbsp;·&nbsp; [💬 66 comments](https://news.ycombinator.com/item?id=51000903) &nbsp;·&nbsp; <sub>by epsteingpt</sub>
 
 ---
 
