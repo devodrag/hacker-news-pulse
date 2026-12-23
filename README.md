@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)**
-  `▲ 102 pts` &nbsp;·&nbsp; [💬 13 comments](https://news.ycombinator.com/item?id=51019176) &nbsp;·&nbsp; <sub>by ma2kx</sub>
+- **[Shellvetica](https://eieio.games/shellvetica/)**
+  `▲ 544 pts` &nbsp;·&nbsp; [💬 93 comments](https://news.ycombinator.com/item?id=51025885) &nbsp;·&nbsp; <sub>by samwho</sub>
 
-- **[Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)**
-  `▲ 1482 pts` &nbsp;·&nbsp; [💬 769 comments](https://news.ycombinator.com/item?id=51012156) &nbsp;·&nbsp; <sub>by iamronaldo</sub>
+- **[Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)**
+  `▲ 165 pts` &nbsp;·&nbsp; [💬 78 comments](https://news.ycombinator.com/item?id=51026332) &nbsp;·&nbsp; <sub>by hubraumhugo</sub>
 
-- **[UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)**
-  `▲ 181 pts` &nbsp;·&nbsp; [💬 14 comments](https://news.ycombinator.com/item?id=51018472) &nbsp;·&nbsp; <sub>by BOOSTERHIDROGEN</sub>
+- **[Is the booming of 2nd hand GPU market a sign that AI demand is stalling?](https://gpumart.com/listings)**
+  `▲ 32 pts` &nbsp;·&nbsp; [💬 40 comments](https://news.ycombinator.com/item?id=51027798) &nbsp;·&nbsp; <sub>by marcyb5st</sub>
 
-- **[Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)**
-  `▲ 821 pts` &nbsp;·&nbsp; [💬 92 comments](https://news.ycombinator.com/item?id=51008888) &nbsp;·&nbsp; <sub>by surprisetalk</sub>
+- **[Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)**
+  `▲ 196 pts` &nbsp;·&nbsp; [💬 88 comments](https://news.ycombinator.com/item?id=51025260) &nbsp;·&nbsp; <sub>by solaarphunk</sub>
 
-- **[Microsoft's 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html)**
-  `▲ 32 pts` &nbsp;·&nbsp; [💬 6 comments](https://news.ycombinator.com/item?id=51019777) &nbsp;·&nbsp; <sub>by marklit</sub>
+- **[Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)**
+  `▲ 266 pts` &nbsp;·&nbsp; [💬 75 comments](https://news.ycombinator.com/item?id=51022963) &nbsp;·&nbsp; <sub>by erfanzar</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth](https://random.earth/)**
-  `▲ 12 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=51008513) &nbsp;·&nbsp; <sub>by kirchhoff</sub>
+- **[Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)**
+  `▲ 165 pts` &nbsp;·&nbsp; [💬 78 comments](https://news.ycombinator.com/item?id=51026332) &nbsp;·&nbsp; <sub>by hubraumhugo</sub>
 
-- **[Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell](https://github.com/otthe/elda)**
-  `▲ 17 pts` &nbsp;·&nbsp; [💬 5 comments](https://news.ycombinator.com/item?id=51019509) &nbsp;·&nbsp; <sub>by makes</sub>
+- **[Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)**
+  `▲ 266 pts` &nbsp;·&nbsp; [💬 75 comments](https://news.ycombinator.com/item?id=51022963) &nbsp;·&nbsp; <sub>by erfanzar</sub>
 
-- **[Show HN: UMI-101 – Teach a low-cost robot arm new tasks using only a camera](https://github.com/walterjansma/umi-101)**
-  `▲ 7 pts` &nbsp;·&nbsp; [💬 1 comments](https://news.ycombinator.com/item?id=50935411) &nbsp;·&nbsp; <sub>by crtd</sub>
+- **[Show HN: Dardo, a super fast open source Rust reimplementation of Skydive](https://github.com/manurueda/dardo)**
+  `▲ 25 pts` &nbsp;·&nbsp; [💬 5 comments](https://news.ycombinator.com/item?id=51011192) &nbsp;·&nbsp; <sub>by manurueda</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
+- **[Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542)**
+  `▲ 167 pts` &nbsp;·&nbsp; [💬 111 comments](https://news.ycombinator.com/item?id=51021542) &nbsp;·&nbsp; <sub>by SweetSoftPillow</sub>
+
 - **[Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)**
-  `▲ 821 pts` &nbsp;·&nbsp; [💬 92 comments](https://news.ycombinator.com/item?id=51008888) &nbsp;·&nbsp; <sub>by surprisetalk</sub>
+  `▲ 998 pts` &nbsp;·&nbsp; [💬 112 comments](https://news.ycombinator.com/item?id=51008888) &nbsp;·&nbsp; <sub>by surprisetalk</sub>
 
-- **[Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)**
-  `▲ 24 pts` &nbsp;·&nbsp; [💬 10 comments](https://news.ycombinator.com/item?id=51020354) &nbsp;·&nbsp; <sub>by fouc</sub>
-
-- **[Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)**
-  `▲ 503 pts` &nbsp;·&nbsp; [💬 54 comments](https://news.ycombinator.com/item?id=51016411) &nbsp;·&nbsp; <sub>by brushfoot</sub>
+- **[Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707)**
+  `▲ 8 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=51027707) &nbsp;·&nbsp; <sub>by stackghost</sub>
 
 ---
 
