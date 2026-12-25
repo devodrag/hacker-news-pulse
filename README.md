@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)**
-  `▲ 1553 pts` &nbsp;·&nbsp; [💬 533 comments](https://news.ycombinator.com/item?id=51027595) &nbsp;·&nbsp; <sub>by jorispeeters</sub>
+- **[Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web](https://freenet.org/about/news/freenet-1-0/)**
+  `▲ 235 pts` &nbsp;·&nbsp; [💬 70 comments](https://news.ycombinator.com/item?id=51052051) &nbsp;·&nbsp; <sub>by theanonymousone</sub>
 
-- **[Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)**
-  `▲ 575 pts` &nbsp;·&nbsp; [💬 181 comments](https://news.ycombinator.com/item?id=51046440) &nbsp;·&nbsp; <sub>by pr337h4m</sub>
+- **[Jev 1.16 Released](https://typesafe.ai/blog/jev-1-16)**
+  `▲ 60 pts` &nbsp;·&nbsp; [💬 23 comments](https://news.ycombinator.com/item?id=51052794) &nbsp;·&nbsp; <sub>by solatic</sub>
 
-- **[Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)**
-  `▲ 1067 pts` &nbsp;·&nbsp; [💬 148 comments](https://news.ycombinator.com/item?id=50991550) &nbsp;·&nbsp; <sub>by abalashov</sub>
+- **[Inference Cooperative is AI under users' control](https://docs.inference.coop/)**
+  `▲ 192 pts` &nbsp;·&nbsp; [💬 74 comments](https://news.ycombinator.com/item?id=51050669) &nbsp;·&nbsp; <sub>by ntnsndr</sub>
 
-- **[What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)**
-  `▲ 159 pts` &nbsp;·&nbsp; [💬 58 comments](https://news.ycombinator.com/item?id=51045612) &nbsp;·&nbsp; <sub>by nithinbekal</sub>
+- **[I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)**
+  `▲ 10 pts` &nbsp;·&nbsp; [💬 4 comments](https://news.ycombinator.com/item?id=51053272) &nbsp;·&nbsp; <sub>by azhenley</sub>
 
-- **[Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)**
-  `▲ 541 pts` &nbsp;·&nbsp; [💬 170 comments](https://news.ycombinator.com/item?id=51041924) &nbsp;·&nbsp; <sub>by amlweems</sub>
+- **[The Grug Brained Developer (2022)](https://grugbrain.dev/)**
+  `▲ 490 pts` &nbsp;·&nbsp; [💬 169 comments](https://news.ycombinator.com/item?id=51049398) &nbsp;·&nbsp; <sub>by tosh</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: Say Sans – see how English sounds](https://adam.am/saysans/)**
-  `▲ 233 pts` &nbsp;·&nbsp; [💬 113 comments](https://news.ycombinator.com/item?id=51028540) &nbsp;·&nbsp; <sub>by adammiribyan</sub>
+- **[Show HN: Rogue edits open-weight language models without using a refusal vector](https://github.com/italianconcerto/roguelm)**
+  `▲ 23 pts` &nbsp;·&nbsp; [💬 2 comments](https://news.ycombinator.com/item?id=51051890) &nbsp;·&nbsp; <sub>by johnnysilicio</sub>
 
-- **[Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://mackgrenfell.com/berlin-wall)**
-  `▲ 269 pts` &nbsp;·&nbsp; [💬 95 comments](https://news.ycombinator.com/item?id=51035998) &nbsp;·&nbsp; <sub>by mektrik</sub>
+- **[Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP](https://microsprite.com/)**
+  `▲ 35 pts` &nbsp;·&nbsp; [💬 7 comments](https://news.ycombinator.com/item?id=51051388) &nbsp;·&nbsp; <sub>by mighil</sub>
 
-- **[Show HN: Ravens - Start a task in one AI, pick it up in another](https://ravens.run/)**
-  `▲ 3 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=51047293) &nbsp;·&nbsp; <sub>by damanamathos</sub>
+- **[Show HN: Rejigged - New Designs from Technic sets you already own](https://rejigged.app/)**
+  `▲ 40 pts` &nbsp;·&nbsp; [💬 6 comments](https://news.ycombinator.com/item?id=51051252) &nbsp;·&nbsp; <sub>by watersb1323</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
-- **[Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205)**
-  `▲ 1326 pts` &nbsp;·&nbsp; [💬 400 comments](https://news.ycombinator.com/item?id=51039205) &nbsp;·&nbsp; <sub>by Bluestein</sub>
+- **[Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528)**
+  `▲ 187 pts` &nbsp;·&nbsp; [💬 133 comments](https://news.ycombinator.com/item?id=51050528) &nbsp;·&nbsp; <sub>by dmitriisn</sub>
 
-- **[Ask HN: Anyone here run A/B tests in physical stores?](https://news.ycombinator.com/item?id=51018893)**
-  `▲ 69 pts` &nbsp;·&nbsp; [💬 45 comments](https://news.ycombinator.com/item?id=51018893) &nbsp;·&nbsp; <sub>by veer5</sub>
+- **[Ask HN: Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983)**
+  `▲ 101 pts` &nbsp;·&nbsp; [💬 35 comments](https://news.ycombinator.com/item?id=51050983) &nbsp;·&nbsp; <sub>by hmokiguess</sub>
 
-- **[Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51044577)**
-  `▲ 55 pts` &nbsp;·&nbsp; [💬 3 comments](https://news.ycombinator.com/item?id=51044577) &nbsp;·&nbsp; <sub>by sarreph</sub>
+- **[Ask HN: Cyberattacks and data breaches – what do you do?](https://news.ycombinator.com/item?id=51050386)**
+  `▲ 71 pts` &nbsp;·&nbsp; [💬 58 comments](https://news.ycombinator.com/item?id=51050386) &nbsp;·&nbsp; <sub>by fandorin</sub>
 
 ---
 
