@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)**
-  `▲ 1081 pts` &nbsp;·&nbsp; [💬 362 comments](https://news.ycombinator.com/item?id=51052051) &nbsp;·&nbsp; <sub>by theanonymousone</sub>
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)**
+  `▲ 364 pts` &nbsp;·&nbsp; [💬 141 comments](https://news.ycombinator.com/item?id=51062875) &nbsp;·&nbsp; <sub>by ksec</sub>
 
-- **[Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147)**
-  `▲ 396 pts` &nbsp;·&nbsp; [💬 631 comments](https://news.ycombinator.com/item?id=51053147) &nbsp;·&nbsp; <sub>by floweronthehill</sub>
+- **[Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)**
+  `▲ 679 pts` &nbsp;·&nbsp; [💬 472 comments](https://news.ycombinator.com/item?id=51061881) &nbsp;·&nbsp; <sub>by thelamer</sub>
 
-- **[Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F)**
-  `▲ 28 pts` &nbsp;·&nbsp; [💬 11 comments](https://news.ycombinator.com/item?id=51058031) &nbsp;·&nbsp; <sub>by surprisetalk</sub>
+- **[Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial)**
+  `▲ 79 pts` &nbsp;·&nbsp; [💬 4 comments](https://news.ycombinator.com/item?id=51055663) &nbsp;·&nbsp; <sub>by geox</sub>
 
-- **[End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)**
-  `▲ 399 pts` &nbsp;·&nbsp; [💬 320 comments](https://news.ycombinator.com/item?id=51054158) &nbsp;·&nbsp; <sub>by czottmann</sub>
+- **[Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)**
+  `▲ 52 pts` &nbsp;·&nbsp; [💬 5 comments](https://news.ycombinator.com/item?id=51063954) &nbsp;·&nbsp; <sub>by acossta</sub>
 
-- **[Happy Eyeballs v3 in Firefox](https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00)**
-  `▲ 21 pts` &nbsp;·&nbsp; [💬 10 comments](https://news.ycombinator.com/item?id=51058181) &nbsp;·&nbsp; <sub>by doodlesdev</sub>
+- **[Global Blackboard service outage due to security incident](https://status.blackboard.com/incidents/c35ypdd8l8zq)**
+  `▲ 78 pts` &nbsp;·&nbsp; [💬 22 comments](https://news.ycombinator.com/item?id=51062716) &nbsp;·&nbsp; <sub>by dwm</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: Serious Games Week – poker, chess, Go, bridge, Ultimate, racing, flight](https://github.com/sim-museum/serious-games-week)**
-  `▲ 3 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=51058513) &nbsp;·&nbsp; <sub>by fifteenth</sub>
+- **[Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)**
+  `▲ 191 pts` &nbsp;·&nbsp; [💬 52 comments](https://news.ycombinator.com/item?id=51059526) &nbsp;·&nbsp; <sub>by tuct</sub>
+
+- **[Show HN: Last Page](https://last-page-game.vercel.app)**
+  `▲ 20 pts` &nbsp;·&nbsp; [💬 16 comments](https://news.ycombinator.com/item?id=51061284) &nbsp;·&nbsp; <sub>by Obi-</sub>
 
 - **[Show HN: Rogue – Edit open-weight language models without using a refusal vector](https://github.com/italianconcerto/roguelm)**
-  `▲ 79 pts` &nbsp;·&nbsp; [💬 10 comments](https://news.ycombinator.com/item?id=51051890) &nbsp;·&nbsp; <sub>by johnnysilicio</sub>
-
-- **[Show HN: Rejigged - New Designs from Technic sets you already own](https://rejigged.app/)**
-  `▲ 81 pts` &nbsp;·&nbsp; [💬 23 comments](https://news.ycombinator.com/item?id=51051252) &nbsp;·&nbsp; <sub>by watersb1323</sub>
+  `▲ 89 pts` &nbsp;·&nbsp; [💬 13 comments](https://news.ycombinator.com/item?id=51051890) &nbsp;·&nbsp; <sub>by johnnysilicio</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
-- **[Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147)**
-  `▲ 396 pts` &nbsp;·&nbsp; [💬 631 comments](https://news.ycombinator.com/item?id=51053147) &nbsp;·&nbsp; <sub>by floweronthehill</sub>
+- **[Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)**
+  `▲ 679 pts` &nbsp;·&nbsp; [💬 472 comments](https://news.ycombinator.com/item?id=51061881) &nbsp;·&nbsp; <sub>by thelamer</sub>
 
-- **[Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528)**
-  `▲ 308 pts` &nbsp;·&nbsp; [💬 208 comments](https://news.ycombinator.com/item?id=51050528) &nbsp;·&nbsp; <sub>by dmitriisn</sub>
+- **[Ask HN: How are you hoping build a business in the AI era?](https://news.ycombinator.com/item?id=51063812)**
+  `▲ 31 pts` &nbsp;·&nbsp; [💬 25 comments](https://news.ycombinator.com/item?id=51063812) &nbsp;·&nbsp; <sub>by shakermaker83</sub>
 
-- **[Ask HN: Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983)**
-  `▲ 153 pts` &nbsp;·&nbsp; [💬 60 comments](https://news.ycombinator.com/item?id=51050983) &nbsp;·&nbsp; <sub>by hmokiguess</sub>
+- **[Ask HN: What is with the whole stop reading code posts?](https://news.ycombinator.com/item?id=51063238)**
+  `▲ 129 pts` &nbsp;·&nbsp; [💬 131 comments](https://news.ycombinator.com/item?id=51063238) &nbsp;·&nbsp; <sub>by pacarvalho</sub>
 
 ---
 
