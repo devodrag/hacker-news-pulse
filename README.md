@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)**
-  `▲ 103 pts` &nbsp;·&nbsp; [💬 15 comments](https://news.ycombinator.com/item?id=51071146) &nbsp;·&nbsp; <sub>by ksec</sub>
+- **[JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)**
+  `▲ 183 pts` &nbsp;·&nbsp; [💬 46 comments](https://news.ycombinator.com/item?id=51075712) &nbsp;·&nbsp; <sub>by matthewmatthew</sub>
 
-- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)**
-  `▲ 1029 pts` &nbsp;·&nbsp; [💬 403 comments](https://news.ycombinator.com/item?id=51062875) &nbsp;·&nbsp; <sub>by ksec</sub>
+- **[Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)**
+  `▲ 291 pts` &nbsp;·&nbsp; [💬 125 comments](https://news.ycombinator.com/item?id=51074546) &nbsp;·&nbsp; <sub>by joshstrange</sub>
 
-- **[Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)**
-  `▲ 299 pts` &nbsp;·&nbsp; [💬 18 comments](https://news.ycombinator.com/item?id=51065904) &nbsp;·&nbsp; <sub>by ndr</sub>
+- **[Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)**
+  `▲ 243 pts` &nbsp;·&nbsp; [💬 170 comments](https://news.ycombinator.com/item?id=51073598) &nbsp;·&nbsp; <sub>by acossta</sub>
 
-- **[Meta-review identifies what works and what doesn't, to reduce crime and violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)**
-  `▲ 95 pts` &nbsp;·&nbsp; [💬 110 comments](https://news.ycombinator.com/item?id=51070087) &nbsp;·&nbsp; <sub>by gmays</sub>
+- **[New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595)**
+  `▲ 423 pts` &nbsp;·&nbsp; [💬 141 comments](https://news.ycombinator.com/item?id=51072633) &nbsp;·&nbsp; <sub>by quantumauditlab</sub>
 
-- **[Stryker – What is mutation testing?](https://stryker-mutator.io/docs/)**
-  `▲ 45 pts` &nbsp;·&nbsp; [💬 18 comments](https://news.ycombinator.com/item?id=51071138) &nbsp;·&nbsp; <sub>by doodlesdev</sub>
+- **[Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)**
+  `▲ 214 pts` &nbsp;·&nbsp; [💬 29 comments](https://news.ycombinator.com/item?id=51073734) &nbsp;·&nbsp; <sub>by _mpn_</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: An ESP32 Car Gauge](https://github.com/zhengnanli/round-gauge)**
-  `▲ 63 pts` &nbsp;·&nbsp; [💬 24 comments](https://news.ycombinator.com/item?id=51069573) &nbsp;·&nbsp; <sub>by subtlemuffins</sub>
+- **[Show HN: Rubiks cube on my portfolio site, synced between everyone with WebRTC](https://a.rno.tt/)**
+  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=51076409) &nbsp;·&nbsp; <sub>by acorn221</sub>
 
-- **[Show HN: Hacker News with the missing slop button](https://sloppy.news)**
-  `▲ 10 pts` &nbsp;·&nbsp; [💬 3 comments](https://news.ycombinator.com/item?id=51071355) &nbsp;·&nbsp; <sub>by remywang</sub>
+- **[Show HN: Look up automaker warranty extensions buried in NHTSA filings](https://crewchief.cc/tools/warranty-extensions)**
+  `▲ 3 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=51075992) &nbsp;·&nbsp; <sub>by meandave</sub>
 
-- **[Show HN: DeepTrainer – An open-source framework for experimental AI research](https://deeptrainer.com)**
-  `▲ 3 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=51071341) &nbsp;·&nbsp; <sub>by naughtiusmax</sub>
+- **[Show HN: A fun chess game I made for my kid](https://chess-in-the-park.crisp-rain-5916.chatgpt.site)**
+  `▲ 4 pts` &nbsp;·&nbsp; [💬 2 comments](https://news.ycombinator.com/item?id=51073713) &nbsp;·&nbsp; <sub>by coziestSoup</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
-- **[Ask HN: Writing a Book](https://news.ycombinator.com/item?id=51071910)**
-  `▲ 7 pts` &nbsp;·&nbsp; [💬 7 comments](https://news.ycombinator.com/item?id=51071910) &nbsp;·&nbsp; <sub>by roede</sub>
+- **[Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273)**
+  `▲ 240 pts` &nbsp;·&nbsp; [💬 263 comments](https://news.ycombinator.com/item?id=51073273) &nbsp;·&nbsp; <sub>by joddystreet</sub>
 
-- **[Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)**
-  `▲ 1673 pts` &nbsp;·&nbsp; [💬 1196 comments](https://news.ycombinator.com/item?id=51061881) &nbsp;·&nbsp; <sub>by thelamer</sub>
+- **[Tell HN: Dot refuses to run sudo, lies about reason](https://news.ycombinator.com/item?id=51076681)**
+  `▲ 15 pts` &nbsp;·&nbsp; [💬 13 comments](https://news.ycombinator.com/item?id=51076681) &nbsp;·&nbsp; <sub>by emilfihlman</sub>
 
-- **[Ask HN: How Would AI Smell?](https://news.ycombinator.com/item?id=51069669)**
-  `▲ 64 pts` &nbsp;·&nbsp; [💬 72 comments](https://news.ycombinator.com/item?id=51069669) &nbsp;·&nbsp; <sub>by alexgyurov</sub>
+- **[Ask HN: What's with the AI psychosis psyop on this forum these days?](https://news.ycombinator.com/item?id=51076993)**
+  `▲ 5 pts` &nbsp;·&nbsp; [💬 6 comments](https://news.ycombinator.com/item?id=51076993) &nbsp;·&nbsp; <sub>by Marczelloni</sub>
 
 ---
 
