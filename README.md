@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) HACKER NEWS PULSE &nbsp;|&nbsp; AUTOMATED DAILY DIGEST</b></code></p>
-  <h1><b>HN PULSE // 2026-12-27</b></h1>
+  <h1><b>HN PULSE // 2026-12-28</b></h1>
   <p>Curated developer intelligence, trending engineering debates, and community showcases.</p>
 </div>
 
@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)**
-  `▲ 183 pts` &nbsp;·&nbsp; [💬 46 comments](https://news.ycombinator.com/item?id=51075712) &nbsp;·&nbsp; <sub>by matthewmatthew</sub>
+- **[I'm Exhausted](https://news.ycombinator.com/item?id=51083345)**
+  `▲ 548 pts` &nbsp;·&nbsp; [💬 241 comments](https://news.ycombinator.com/item?id=51083345) &nbsp;·&nbsp; <sub>by eayurt</sub>
 
-- **[Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)**
-  `▲ 291 pts` &nbsp;·&nbsp; [💬 125 comments](https://news.ycombinator.com/item?id=51074546) &nbsp;·&nbsp; <sub>by joshstrange</sub>
+- **[Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)**
+  `▲ 435 pts` &nbsp;·&nbsp; [💬 103 comments](https://news.ycombinator.com/item?id=51081074) &nbsp;·&nbsp; <sub>by pavel_lishin</sub>
 
-- **[Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)**
-  `▲ 243 pts` &nbsp;·&nbsp; [💬 170 comments](https://news.ycombinator.com/item?id=51073598) &nbsp;·&nbsp; <sub>by acossta</sub>
+- **[M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/)**
+  `▲ 534 pts` &nbsp;·&nbsp; [💬 282 comments](https://news.ycombinator.com/item?id=51080048) &nbsp;·&nbsp; <sub>by cwaffles</sub>
 
-- **[New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595)**
-  `▲ 423 pts` &nbsp;·&nbsp; [💬 141 comments](https://news.ycombinator.com/item?id=51072633) &nbsp;·&nbsp; <sub>by quantumauditlab</sub>
+- **[Joining Thinking Machines](https://www.andyrdt.com/posts/joining-thinking-machines)**
+  `▲ 42 pts` &nbsp;·&nbsp; [💬 10 comments](https://news.ycombinator.com/item?id=51084032) &nbsp;·&nbsp; <sub>by gwgundersen</sub>
 
-- **[Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)**
-  `▲ 214 pts` &nbsp;·&nbsp; [💬 29 comments](https://news.ycombinator.com/item?id=51073734) &nbsp;·&nbsp; <sub>by _mpn_</sub>
+- **[US Has Attacked Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)**
+  `▲ 204 pts` &nbsp;·&nbsp; [💬 98 comments](https://news.ycombinator.com/item?id=51084326) &nbsp;·&nbsp; <sub>by illidan1000</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: Rubiks cube on my portfolio site, synced between everyone with WebRTC](https://a.rno.tt/)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=51076409) &nbsp;·&nbsp; <sub>by acorn221</sub>
+- **[Show HN: Bureau – Write your C++ game UI with React](https://bureau.tubatuba.net/)**
+  `▲ 5 pts` &nbsp;·&nbsp; [💬 4 comments](https://news.ycombinator.com/item?id=51024641) &nbsp;·&nbsp; <sub>by phaser</sub>
 
-- **[Show HN: Look up automaker warranty extensions buried in NHTSA filings](https://crewchief.cc/tools/warranty-extensions)**
-  `▲ 3 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=51075992) &nbsp;·&nbsp; <sub>by meandave</sub>
+- **[Show HN: Multiplayer ADE for Teams Alignment](https://chord.xerus.ai)**
+  `▲ 13 pts` &nbsp;·&nbsp; [💬 3 comments](https://news.ycombinator.com/item?id=51081274) &nbsp;·&nbsp; <sub>by raghav0610</sub>
 
-- **[Show HN: A fun chess game I made for my kid](https://chess-in-the-park.crisp-rain-5916.chatgpt.site)**
-  `▲ 4 pts` &nbsp;·&nbsp; [💬 2 comments](https://news.ycombinator.com/item?id=51073713) &nbsp;·&nbsp; <sub>by coziestSoup</sub>
+- **[Show HN: Clangwerk – Ultrafast compiling patch for Clang](https://github.com/bonninr/clangwerk)**
+  `▲ 3 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=51083774) &nbsp;·&nbsp; <sub>by temporal_123</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
-- **[Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273)**
-  `▲ 240 pts` &nbsp;·&nbsp; [💬 263 comments](https://news.ycombinator.com/item?id=51073273) &nbsp;·&nbsp; <sub>by joddystreet</sub>
+- **[I'm Exhausted](https://news.ycombinator.com/item?id=51083345)**
+  `▲ 548 pts` &nbsp;·&nbsp; [💬 241 comments](https://news.ycombinator.com/item?id=51083345) &nbsp;·&nbsp; <sub>by eayurt</sub>
 
-- **[Tell HN: Dot refuses to run sudo, lies about reason](https://news.ycombinator.com/item?id=51076681)**
-  `▲ 15 pts` &nbsp;·&nbsp; [💬 13 comments](https://news.ycombinator.com/item?id=51076681) &nbsp;·&nbsp; <sub>by emilfihlman</sub>
+- **[Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177)**
+  `▲ 129 pts` &nbsp;·&nbsp; [💬 345 comments](https://news.ycombinator.com/item?id=51080177) &nbsp;·&nbsp; <sub>by cookiengineer</sub>
 
-- **[Ask HN: What's with the AI psychosis psyop on this forum these days?](https://news.ycombinator.com/item?id=51076993)**
-  `▲ 5 pts` &nbsp;·&nbsp; [💬 6 comments](https://news.ycombinator.com/item?id=51076993) &nbsp;·&nbsp; <sub>by Marczelloni</sub>
+- **[Muse AI passes "Verify you're human"](https://news.ycombinator.com/item?id=51085203)**
+  `▲ 2 pts` &nbsp;·&nbsp; [💬 1 comments](https://news.ycombinator.com/item?id=51085203) &nbsp;·&nbsp; <sub>by high_byte</sub>
 
 ---
 
