@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Time to DeClaude](https://de-claude.net/)**
-  `▲ 918 pts` &nbsp;·&nbsp; [💬 197 comments](https://news.ycombinator.com/item?id=51093837) &nbsp;·&nbsp; <sub>by hdjY28</sub>
+- **[Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)**
+  `▲ 670 pts` &nbsp;·&nbsp; [💬 461 comments](https://news.ycombinator.com/item?id=51097445) &nbsp;·&nbsp; <sub>by matthieu_bl</sub>
 
-- **[Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)**
-  `▲ 504 pts` &nbsp;·&nbsp; [💬 235 comments](https://news.ycombinator.com/item?id=51093501) &nbsp;·&nbsp; <sub>by LawnGnome</sub>
+- **[OpenRouter for Uncensored Models](https://openuncensored.com)**
+  `▲ 330 pts` &nbsp;·&nbsp; [💬 119 comments](https://news.ycombinator.com/item?id=51097527) &nbsp;·&nbsp; <sub>by mmh0000</sub>
 
-- **[Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)**
-  `▲ 526 pts` &nbsp;·&nbsp; [💬 165 comments](https://news.ycombinator.com/item?id=51093851) &nbsp;·&nbsp; <sub>by prototo3</sub>
+- **[The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)**
+  `▲ 625 pts` &nbsp;·&nbsp; [💬 298 comments](https://news.ycombinator.com/item?id=51093131) &nbsp;·&nbsp; <sub>by airhangerf15</sub>
 
-- **[Fraude – Anthropic Wall of Shame](https://edison-land.github.io/fraude/?lang=en)**
-  `▲ 277 pts` &nbsp;·&nbsp; [💬 53 comments](https://news.ycombinator.com/item?id=51093899) &nbsp;·&nbsp; <sub>by hdjY28</sub>
+- **[Claymation with Three.js](https://github.com/fournarin/claymation)**
+  `▲ 845 pts` &nbsp;·&nbsp; [💬 145 comments](https://news.ycombinator.com/item?id=51090336) &nbsp;·&nbsp; <sub>by _doctor_love</sub>
 
-- **[New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike](https://www.petervijeh.com/projects/cuba-strike)**
-  `▲ 72 pts` &nbsp;·&nbsp; [💬 17 comments](https://news.ycombinator.com/item?id=51095595) &nbsp;·&nbsp; <sub>by p-s-v</sub>
+- **[What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)**
+  `▲ 466 pts` &nbsp;·&nbsp; [💬 150 comments](https://news.ycombinator.com/item?id=51092981) &nbsp;·&nbsp; <sub>by ChrisArchitect</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises](https://yacht-simulator.up.railway.app)**
-  `▲ 49 pts` &nbsp;·&nbsp; [💬 9 comments](https://news.ycombinator.com/item?id=51093827) &nbsp;·&nbsp; <sub>by Tomasmillar</sub>
+- **[Show HN: gpucc – An experimental fully GPU-based C compiler](https://github.com/kklemon/gpucc)**
+  `▲ 51 pts` &nbsp;·&nbsp; [💬 21 comments](https://news.ycombinator.com/item?id=51079151) &nbsp;·&nbsp; <sub>by kklemon</sub>
 
 - **[Show HN: Stem Fission, a new music source separation model](https://github.com/facebookresearch/stem-fission)**
-  `▲ 25 pts` &nbsp;·&nbsp; [💬 6 comments](https://news.ycombinator.com/item?id=51094636) &nbsp;·&nbsp; <sub>by Reubend</sub>
+  `▲ 116 pts` &nbsp;·&nbsp; [💬 33 comments](https://news.ycombinator.com/item?id=51094636) &nbsp;·&nbsp; <sub>by Reubend</sub>
 
-- **[Show HN: Outfit – Portable Ruby for Computers and Smartphones](https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/)**
-  `▲ 51 pts` &nbsp;·&nbsp; [💬 11 comments](https://news.ycombinator.com/item?id=51055323) &nbsp;·&nbsp; <sub>by Kerrick</sub>
+- **[Show HN: Browser converter for 100 PCB CAD formats, tested on 200k boards](https://pcbx.tools/)**
+  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=51100780) &nbsp;·&nbsp; <sub>by sergeyzorin</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
-- **[Tell HN: Read more "noob" stories and comments](https://news.ycombinator.com/item?id=51093184)**
-  `▲ 60 pts` &nbsp;·&nbsp; [💬 21 comments](https://news.ycombinator.com/item?id=51093184) &nbsp;·&nbsp; <sub>by Purplestein</sub>
+- **[Ask HN: Help Me Switch from Claude](https://news.ycombinator.com/item?id=51101377)**
+  `▲ 2 pts` &nbsp;·&nbsp; [💬 4 comments](https://news.ycombinator.com/item?id=51101377) &nbsp;·&nbsp; <sub>by sctgrhm</sub>
 
-- **[Hit a Guardrail- File a Chargeback](https://news.ycombinator.com/item?id=51095831)**
-  `▲ 7 pts` &nbsp;·&nbsp; [💬 2 comments](https://news.ycombinator.com/item?id=51095831) &nbsp;·&nbsp; <sub>by solarpunk_enthu</sub>
+- **[Tell HN: Read more "noob" stories and comments](https://news.ycombinator.com/item?id=51093184)**
+  `▲ 85 pts` &nbsp;·&nbsp; [💬 28 comments](https://news.ycombinator.com/item?id=51093184) &nbsp;·&nbsp; <sub>by Purplestein</sub>
 
 - **[Ask HN: What's your optimistic take on software engineering going forward?](https://news.ycombinator.com/item?id=51088098)**
-  `▲ 58 pts` &nbsp;·&nbsp; [💬 135 comments](https://news.ycombinator.com/item?id=51088098) &nbsp;·&nbsp; <sub>by entropicboot</sub>
+  `▲ 72 pts` &nbsp;·&nbsp; [💬 156 comments](https://news.ycombinator.com/item?id=51088098) &nbsp;·&nbsp; <sub>by entropicboot</sub>
 
 ---
 
