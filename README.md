@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)**
-  `▲ 670 pts` &nbsp;·&nbsp; [💬 461 comments](https://news.ycombinator.com/item?id=51097445) &nbsp;·&nbsp; <sub>by matthieu_bl</sub>
+- **[A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)**
+  `▲ 242 pts` &nbsp;·&nbsp; [💬 60 comments](https://news.ycombinator.com/item?id=51109070) &nbsp;·&nbsp; <sub>by MrFinch</sub>
 
-- **[OpenRouter for Uncensored Models](https://openuncensored.com)**
-  `▲ 330 pts` &nbsp;·&nbsp; [💬 119 comments](https://news.ycombinator.com/item?id=51097527) &nbsp;·&nbsp; <sub>by mmh0000</sub>
+- **[Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)**
+  `▲ 1345 pts` &nbsp;·&nbsp; [💬 710 comments](https://news.ycombinator.com/item?id=51104011) &nbsp;·&nbsp; <sub>by acossta</sub>
 
-- **[The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)**
-  `▲ 625 pts` &nbsp;·&nbsp; [💬 298 comments](https://news.ycombinator.com/item?id=51093131) &nbsp;·&nbsp; <sub>by airhangerf15</sub>
+- **[Europe's Electricity, Live](https://380kv.eu/)**
+  `▲ 440 pts` &nbsp;·&nbsp; [💬 187 comments](https://news.ycombinator.com/item?id=51106419) &nbsp;·&nbsp; <sub>by plurby</sub>
 
-- **[Claymation with Three.js](https://github.com/fournarin/claymation)**
-  `▲ 845 pts` &nbsp;·&nbsp; [💬 145 comments](https://news.ycombinator.com/item?id=51090336) &nbsp;·&nbsp; <sub>by _doctor_love</sub>
+- **[ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)**
+  `▲ 51 pts` &nbsp;·&nbsp; [💬 9 comments](https://news.ycombinator.com/item?id=51109304) &nbsp;·&nbsp; <sub>by agusnicco</sub>
 
-- **[What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)**
-  `▲ 466 pts` &nbsp;·&nbsp; [💬 150 comments](https://news.ycombinator.com/item?id=51092981) &nbsp;·&nbsp; <sub>by ChrisArchitect</sub>
+- **[We have forgotten that privacy is a means, not a goal [video]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal)**
+  `▲ 71 pts` &nbsp;·&nbsp; [💬 20 comments](https://news.ycombinator.com/item?id=51108394) &nbsp;·&nbsp; <sub>by layer8</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
+- **[Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/)**
+  `▲ 12 pts` &nbsp;·&nbsp; [💬 2 comments](https://news.ycombinator.com/item?id=51096951) &nbsp;·&nbsp; <sub>by omalled</sub>
+
 - **[Show HN: gpucc – An experimental fully GPU-based C compiler](https://github.com/kklemon/gpucc)**
-  `▲ 51 pts` &nbsp;·&nbsp; [💬 21 comments](https://news.ycombinator.com/item?id=51079151) &nbsp;·&nbsp; <sub>by kklemon</sub>
+  `▲ 103 pts` &nbsp;·&nbsp; [💬 60 comments](https://news.ycombinator.com/item?id=51079151) &nbsp;·&nbsp; <sub>by kklemon</sub>
 
-- **[Show HN: Stem Fission, a new music source separation model](https://github.com/facebookresearch/stem-fission)**
-  `▲ 116 pts` &nbsp;·&nbsp; [💬 33 comments](https://news.ycombinator.com/item?id=51094636) &nbsp;·&nbsp; <sub>by Reubend</sub>
-
-- **[Show HN: Browser converter for 100 PCB CAD formats, tested on 200k boards](https://pcbx.tools/)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=51100780) &nbsp;·&nbsp; <sub>by sergeyzorin</sub>
+- **[Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/)**
+  `▲ 203 pts` &nbsp;·&nbsp; [💬 75 comments](https://news.ycombinator.com/item?id=51104266) &nbsp;·&nbsp; <sub>by saretup</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
-- **[Ask HN: Help Me Switch from Claude](https://news.ycombinator.com/item?id=51101377)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 4 comments](https://news.ycombinator.com/item?id=51101377) &nbsp;·&nbsp; <sub>by sctgrhm</sub>
+- **[Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)**
+  `▲ 19 pts` &nbsp;·&nbsp; [💬 11 comments](https://news.ycombinator.com/item?id=51109767) &nbsp;·&nbsp; <sub>by ex-aws-dude</sub>
 
-- **[Tell HN: Read more "noob" stories and comments](https://news.ycombinator.com/item?id=51093184)**
-  `▲ 85 pts` &nbsp;·&nbsp; [💬 28 comments](https://news.ycombinator.com/item?id=51093184) &nbsp;·&nbsp; <sub>by Purplestein</sub>
+- **[Ask HN: With cheap cracked LLMs – will jailbreaking "freemium" services bloom?](https://news.ycombinator.com/item?id=51104172)**
+  `▲ 61 pts` &nbsp;·&nbsp; [💬 57 comments](https://news.ycombinator.com/item?id=51104172) &nbsp;·&nbsp; <sub>by go_elmo</sub>
 
-- **[Ask HN: What's your optimistic take on software engineering going forward?](https://news.ycombinator.com/item?id=51088098)**
-  `▲ 72 pts` &nbsp;·&nbsp; [💬 156 comments](https://news.ycombinator.com/item?id=51088098) &nbsp;·&nbsp; <sub>by entropicboot</sub>
+- **[Ask HN: What is the end game of AI?](https://news.ycombinator.com/item?id=51108165)**
+  `▲ 46 pts` &nbsp;·&nbsp; [💬 92 comments](https://news.ycombinator.com/item?id=51108165) &nbsp;·&nbsp; <sub>by atleastoptimal</sub>
 
 ---
 
