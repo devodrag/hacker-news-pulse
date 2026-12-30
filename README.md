@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
+- **[Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)**
+  `▲ 642 pts` &nbsp;·&nbsp; [💬 301 comments](https://news.ycombinator.com/item?id=51120999) &nbsp;·&nbsp; <sub>by frabjoused</sub>
+
+- **[RSS is the best social media network/platform/protocol](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)**
+  `▲ 84 pts` &nbsp;·&nbsp; [💬 27 comments](https://news.ycombinator.com/item?id=51123718) &nbsp;·&nbsp; <sub>by speckx</sub>
+
+- **[How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)**
+  `▲ 446 pts` &nbsp;·&nbsp; [💬 89 comments](https://news.ycombinator.com/item?id=51120884) &nbsp;·&nbsp; <sub>by jonathanhuang</sub>
+
 - **[Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)**
-  `▲ 250 pts` &nbsp;·&nbsp; [💬 175 comments](https://news.ycombinator.com/item?id=51090202) &nbsp;·&nbsp; <sub>by amarlearning</sub>
+  `▲ 1016 pts` &nbsp;·&nbsp; [💬 690 comments](https://news.ycombinator.com/item?id=51090202) &nbsp;·&nbsp; <sub>by amarlearning</sub>
 
-- **[A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)**
-  `▲ 1137 pts` &nbsp;·&nbsp; [💬 477 comments](https://news.ycombinator.com/item?id=51109070) &nbsp;·&nbsp; <sub>by MrFinch</sub>
-
-- **[A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)**
-  `▲ 51 pts` &nbsp;·&nbsp; [💬 12 comments](https://news.ycombinator.com/item?id=51115843) &nbsp;·&nbsp; <sub>by matt_d</sub>
-
-- **[Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)**
-  `▲ 115 pts` &nbsp;·&nbsp; [💬 44 comments](https://news.ycombinator.com/item?id=51115249) &nbsp;·&nbsp; <sub>by piyh</sub>
-
-- **[Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)**
-  `▲ 581 pts` &nbsp;·&nbsp; [💬 393 comments](https://news.ycombinator.com/item?id=51109767) &nbsp;·&nbsp; <sub>by ex-aws-dude</sub>
+- **[Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)**
+  `▲ 233 pts` &nbsp;·&nbsp; [💬 73 comments](https://news.ycombinator.com/item?id=51120843) &nbsp;·&nbsp; <sub>by idempotent_</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM](https://john-leitch.github.io/win31.html)**
-  `▲ 193 pts` &nbsp;·&nbsp; [💬 90 comments](https://news.ycombinator.com/item?id=51104864) &nbsp;·&nbsp; <sub>by JohnLeitch</sub>
+- **[Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale](https://strict.ai/blog/peer-to-peer-mac-screen-sharing)**
+  `▲ 20 pts` &nbsp;·&nbsp; [💬 8 comments](https://news.ycombinator.com/item?id=51122864) &nbsp;·&nbsp; <sub>by jjeremycai</sub>
 
-- **[Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)**
-  `▲ 125 pts` &nbsp;·&nbsp; [💬 25 comments](https://news.ycombinator.com/item?id=51102137) &nbsp;·&nbsp; <sub>by champike</sub>
+- **[Show HN: I indexed 200k UI components so Claude stops building its own](https://github.com/mishafyi/OpenDesign-MCP)**
+  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=51123786) &nbsp;·&nbsp; <sub>by mishazero</sub>
 
-- **[Show HN: A small image compressor that guesses and stores only its mistakes](https://github.com/eran-str/blocks-and-guessing)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=51116731) &nbsp;·&nbsp; <sub>by eran-str</sub>
+- **[Show HN: I parse the NBA's injury report PDFs to warn fantasy players](https://courtriskradar.com/)**
+  `▲ 3 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=51123527) &nbsp;·&nbsp; <sub>by shaytola</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
+- **[Ask HN: Which Linux distros are your favs?](https://news.ycombinator.com/item?id=51122670)**
+  `▲ 15 pts` &nbsp;·&nbsp; [💬 22 comments](https://news.ycombinator.com/item?id=51122670) &nbsp;·&nbsp; <sub>by herokaizer</sub>
+
 - **[Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)**
-  `▲ 581 pts` &nbsp;·&nbsp; [💬 393 comments](https://news.ycombinator.com/item?id=51109767) &nbsp;·&nbsp; <sub>by ex-aws-dude</sub>
+  `▲ 804 pts` &nbsp;·&nbsp; [💬 527 comments](https://news.ycombinator.com/item?id=51109767) &nbsp;·&nbsp; <sub>by ex-aws-dude</sub>
 
-- **[Ask HN: With cheap cracked LLMs – will jailbreaking "freemium" services bloom?](https://news.ycombinator.com/item?id=51104172)**
-  `▲ 77 pts` &nbsp;·&nbsp; [💬 65 comments](https://news.ycombinator.com/item?id=51104172) &nbsp;·&nbsp; <sub>by go_elmo</sub>
-
-- **[Ask HN: Why Build a Software Factory?](https://news.ycombinator.com/item?id=51103021)**
-  `▲ 84 pts` &nbsp;·&nbsp; [💬 106 comments](https://news.ycombinator.com/item?id=51103021) &nbsp;·&nbsp; <sub>by das_kraken</sub>
+- **[Ask HN: How has your attention span changed in 2026?](https://news.ycombinator.com/item?id=51119725)**
+  `▲ 28 pts` &nbsp;·&nbsp; [💬 28 comments](https://news.ycombinator.com/item?id=51119725) &nbsp;·&nbsp; <sub>by sundar_p</sub>
 
 ---
 
