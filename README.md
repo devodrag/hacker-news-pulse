@@ -8,46 +8,46 @@
 
 ### <code>( 01 ) // TOP INTELLIGENCE</code>
 
-- **[Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)**
-  `▲ 334 pts` &nbsp;·&nbsp; [💬 76 comments](https://news.ycombinator.com/item?id=51143884) &nbsp;·&nbsp; <sub>by aiunpacks</sub>
+- **[TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)**
+  `▲ 478 pts` &nbsp;·&nbsp; [💬 153 comments](https://news.ycombinator.com/item?id=51148915) &nbsp;·&nbsp; <sub>by lasajar</sub>
 
-- **[The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/)**
-  `▲ 553 pts` &nbsp;·&nbsp; [💬 105 comments](https://news.ycombinator.com/item?id=51137492) &nbsp;·&nbsp; <sub>by rzk</sub>
+- **[Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer](https://ooopsie.dev/)**
+  `▲ 47 pts` &nbsp;·&nbsp; [💬 75 comments](https://news.ycombinator.com/item?id=51146566) &nbsp;·&nbsp; <sub>by mattgodbolt</sub>
 
-- **[Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/)**
-  `▲ 178 pts` &nbsp;·&nbsp; [💬 43 comments](https://news.ycombinator.com/item?id=51143406) &nbsp;·&nbsp; <sub>by Jimmc414</sub>
+- **[localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/)**
+  `▲ 768 pts` &nbsp;·&nbsp; [💬 174 comments](https://news.ycombinator.com/item?id=51146184) &nbsp;·&nbsp; <sub>by michalc</sub>
 
-- **[River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)**
-  `▲ 870 pts` &nbsp;·&nbsp; [💬 220 comments](https://news.ycombinator.com/item?id=51136885) &nbsp;·&nbsp; <sub>by jasondavies</sub>
+- **[What if the bottleneck is software demand, not supply?](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/)**
+  `▲ 316 pts` &nbsp;·&nbsp; [💬 331 comments](https://news.ycombinator.com/item?id=51147917) &nbsp;·&nbsp; <sub>by lokicik</sub>
 
-- **[A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)**
-  `▲ 56 pts` &nbsp;·&nbsp; [💬 15 comments](https://news.ycombinator.com/item?id=51144190) &nbsp;·&nbsp; <sub>by felineflock</sub>
+- **[Tell HN: Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413)**
+  `▲ 209 pts` &nbsp;·&nbsp; [💬 48 comments](https://news.ycombinator.com/item?id=51150413) &nbsp;·&nbsp; <sub>by smsm42</sub>
 
 ---
 
 ### <code>( 02 ) // SHOW HN (NEW TOOLS)</code>
 
-- **[Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/)**
-  `▲ 19 pts` &nbsp;·&nbsp; [💬 2 comments](https://news.ycombinator.com/item?id=51096951) &nbsp;·&nbsp; <sub>by omalled</sub>
+- **[Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer](https://ooopsie.dev/)**
+  `▲ 47 pts` &nbsp;·&nbsp; [💬 75 comments](https://news.ycombinator.com/item?id=51146566) &nbsp;·&nbsp; <sub>by mattgodbolt</sub>
 
-- **[Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube](https://henrygetz.github.io/PhotoBomb3D/)**
-  `▲ 36 pts` &nbsp;·&nbsp; [💬 4 comments](https://news.ycombinator.com/item?id=51143447) &nbsp;·&nbsp; <sub>by photofold3d</sub>
+- **[Show HN: Big Wide – A social network built on RSS](https://bigwide.net/)**
+  `▲ 94 pts` &nbsp;·&nbsp; [💬 17 comments](https://news.ycombinator.com/item?id=51135410) &nbsp;·&nbsp; <sub>by tjansen</sub>
 
-- **[Show HN: Turn any product URL or GitHub release into a 7-day launch sprint](https://marketmindhq.pages.dev/tools/url-to-campaign/)**
-  `▲ 2 pts` &nbsp;·&nbsp; [💬 0 comments](https://news.ycombinator.com/item?id=51144434) &nbsp;·&nbsp; <sub>by ritishpk</sub>
+- **[Show HN: mi1gba – run Monkey Island 1 on a gba](https://github.com/iamjackg/mi1gba)**
+  `▲ 15 pts` &nbsp;·&nbsp; [💬 2 comments](https://news.ycombinator.com/item?id=51148773) &nbsp;·&nbsp; <sub>by iamjackg</sub>
 
 ---
 
 ### <code>( 03 ) // ASK HN (DISCUSSIONS)</code>
 
-- **[Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671)**
-  `▲ 635 pts` &nbsp;·&nbsp; [💬 458 comments](https://news.ycombinator.com/item?id=51139671) &nbsp;·&nbsp; <sub>by matt3210</sub>
+- **[Tell HN: Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413)**
+  `▲ 209 pts` &nbsp;·&nbsp; [💬 48 comments](https://news.ycombinator.com/item?id=51150413) &nbsp;·&nbsp; <sub>by smsm42</sub>
 
-- **[Ask HN: Good alternatives to Claude?](https://news.ycombinator.com/item?id=51139409)**
-  `▲ 374 pts` &nbsp;·&nbsp; [💬 221 comments](https://news.ycombinator.com/item?id=51139409) &nbsp;·&nbsp; <sub>by Michelangelo11</sub>
+- **[Ask HN: What career will you switch to when AI replaces developers?](https://news.ycombinator.com/item?id=51146328)**
+  `▲ 282 pts` &nbsp;·&nbsp; [💬 606 comments](https://news.ycombinator.com/item?id=51146328) &nbsp;·&nbsp; <sub>by DGAP</sub>
 
-- **[Tell HN: Today I have some hope about programming](https://news.ycombinator.com/item?id=51142125)**
-  `▲ 129 pts` &nbsp;·&nbsp; [💬 57 comments](https://news.ycombinator.com/item?id=51142125) &nbsp;·&nbsp; <sub>by hashmap</sub>
+- **[Ask HN: Print Magazines Worth Supporting?](https://news.ycombinator.com/item?id=51149801)**
+  `▲ 25 pts` &nbsp;·&nbsp; [💬 48 comments](https://news.ycombinator.com/item?id=51149801) &nbsp;·&nbsp; <sub>by hentrep</sub>
 
 ---
 
